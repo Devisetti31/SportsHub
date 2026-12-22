@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 44" width="220" height="44">
+  <rect x="2" y="4" width="36" height="36" rx="9" fill="#B5122B" />
+  <path d="M12 31 L18 13 H24 L18 31 Z" fill="#FFFFFF" />
+  <path d="M22 31 L26 19 H31 L27 31 Z" fill="#171717" />
+  <text x="48" y="30" font-family="Oswald, Impact, sans-serif" font-weight="700" font-size="24" letter-spacing="1.5" fill="#171717">SPORTS HUB</text>
+</svg>

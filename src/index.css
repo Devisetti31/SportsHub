@@ -1,0 +1,201 @@
+@import "tailwindcss";
+
+:root {
+  /* Brand colors */
+  --color-primary: #B5122B;
+  --color-primary-dark: #800D22;
+  --color-primary-light: #D7263D;
+  --color-primary-soft: #E85D75;
+
+  /* Backgrounds */
+  --color-white: #FFFFFF;
+  --color-warm-white: #FAF9F7;
+  --color-ice-white: #F4F6F8;
+  --color-pale-crimson: #FCE8EC;
+
+  /* Text */
+  --color-heading: #171717;
+  --color-text: #414141;
+  --color-muted: #777777;
+  --color-inverse: #FFFFFF;
+
+  /* Borders */
+  --color-border: #E5E5E5;
+
+  /* Dark surfaces */
+  --color-carbon: #171717;
+  --color-charcoal: #292929;
+  --color-graphite: #414141;
+
+  /* Status colors */
+  --color-success: #218653;
+  --color-warning: #E5A12A;
+  --color-info: #2878C7;
+
+  /* Gradients */
+  --gradient-primary: linear-gradient(135deg, #B5122B, #800D22);
+  --gradient-crimson: linear-gradient(135deg, #D7263D, #B5122B, #800D22);
+  --gradient-dark: linear-gradient(135deg, #171717, #292929);
+  --gradient-light: linear-gradient(135deg, #FFFFFF, #F4F6F8);
+
+  /* Typography */
+  --font-heading: "Oswald", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-display: "Bebas Neue", system-ui, sans-serif;
+
+  /* Font sizes */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2rem;
+  --text-4xl: 2.75rem;
+  --text-hero: clamp(3rem, 7vw, 6.5rem);
+
+  /* Layout */
+  --container-width: 1440px;
+  --page-padding: clamp(1rem, 4vw, 4rem);
+  --section-spacing: clamp(4rem, 7vw, 7rem);
+
+  /* Border radius */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-xl: 30px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-soft: 0 8px 24px rgba(23, 23, 23, 0.07);
+  --shadow-card: 0 14px 35px rgba(23, 23, 23, 0.10);
+  --shadow-hover: 0 24px 55px rgba(23, 23, 23, 0.16);
+  --shadow-crimson: 0 12px 30px rgba(181, 18, 43, 0.22);
+
+  /* 3D effects */
+  --perspective: 1200px;
+  --transition-fast: 180ms ease;
+  --transition-normal: 300ms ease;
+  --transition-smooth: 500ms cubic-bezier(.2, .8, .2, 1);
+}
+
+@theme {
+  --font-display: "Oswald", system-ui, sans-serif;
+  --font-promo: "Bebas Neue", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: var(--color-white);
+    color: var(--color-heading);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: var(--color-white);
+    color: var(--color-text);
+    overflow-x: clip;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-heading);
+  }
+}
+
+.font-promo {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.hero-display-title {
+  font-size: var(--text-hero);
+  line-height: 0.94;
+  letter-spacing: -0.015em;
+}
+
+/* 3D Product & Showcase Card System */
+.perspective-stage {
+  perspective: var(--perspective);
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.product-card {
+  transform-style: preserve-3d;
+  perspective: var(--perspective);
+  transition: transform 400ms ease, box-shadow 400ms ease, border-color 300ms ease;
+}
+
+.product-card:hover {
+  transform: translateY(-10px) rotateX(2deg) rotateY(-2deg);
+  box-shadow: var(--shadow-hover);
+}
+
+.product-image {
+  transition: transform 500ms ease;
+}
+
+.product-card:hover .product-image {
+  transform: scale(1.06) translateZ(18px);
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotateX(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotateX(2deg);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 5.5s ease-in-out infinite;
+}
+
+@keyframes subtleFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: subtleFadeUp 0.4s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .product-card:hover,
+  .product-card:hover .product-image {
+    transform: none !important;
+  }
+}
+
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 560px;
+}

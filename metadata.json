@@ -1,0 +1,6 @@
+{
+  "name": "SPORTS HUB — Performance Sportswear & Athletic Equipment",
+  "description": "Complete multi-sport athletic apparel, customized team uniforms, footwear, and professional sports equipment storefront.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

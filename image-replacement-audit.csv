@@ -1,0 +1,211 @@
+Type,ID_or_Slug,Name,Sport_or_Category,Image_Path,Status
+Sport,football,"Football / Soccer",Category Banner,/src/assets/images/football_match_gear_1797833685635.jpg,Verified Unique Photo
+Sport,cricket,"Cricket",Category Banner,/src/assets/images/cricket_pro_gear_1797833686966.jpg,Verified Unique Photo
+Sport,basketball,"Basketball",Category Banner,/src/assets/images/basketball_court_gear_1797833684823.jpg,Verified Unique Photo
+Sport,badminton,"Badminton",Category Banner,/src/assets/images/badminton_court_banner_1797836162287.jpg,Verified Unique Photo
+Sport,tennis,"Tennis",Category Banner,/src/assets/images/tennis_court_banner_1797836168041.jpg,Verified Unique Photo
+Sport,volleyball,"Volleyball",Category Banner,/src/assets/images/volleyball_match_banner_1797836166581.jpg,Verified Unique Photo
+Sport,running,"Running & Athletics",Category Banner,/src/assets/images/hero_athletic_campaign_1797833687194.jpg,Verified Unique Photo
+Sport,gym-fitness,"Gym & Fitness",Category Banner,/src/assets/images/fitness_training_gear_1797833683392.jpg,Verified Unique Photo
+Sport,boxing,"Boxing",Category Banner,/src/assets/images/boxing_ring_banner_1797836159861.jpg,Verified Unique Photo
+Sport,martial-arts,"Martial Arts",Category Banner,/images/sports/martial-arts.jpg,Verified Unique Photo
+Sport,hockey,"Hockey",Category Banner,/images/sports/hockey.jpg,Verified Unique Photo
+Sport,table-tennis,"Table Tennis",Category Banner,/images/sports/table-tennis.jpg,Verified Unique Photo
+Sport,swimming,"Swimming",Category Banner,/src/assets/images/swimming_pool_banner_1797836160021.jpg,Verified Unique Photo
+Sport,rugby,"Rugby",Category Banner,/images/sports/rugby.jpg,Verified Unique Photo
+Sport,golf,"Golf",Category Banner,/images/sports/golf.jpg,Verified Unique Photo
+Sport,cycling,"Cycling",Category Banner,/src/assets/images/cycling_road_banner_1797836166929.jpg,Verified Unique Photo
+Sport,kabaddi,"Kabaddi",Category Banner,/images/sports/kabaddi.jpg,Verified Unique Photo
+Sport,kho-kho,"Kho-Kho",Category Banner,/images/sports/kho-kho.jpg,Verified Unique Photo
+Sport,baseball,"Baseball",Category Banner,/images/sports/baseball.jpg,Verified Unique Photo
+Sport,softball,"Softball",Category Banner,/images/sports/softball.jpg,Verified Unique Photo
+Sport,handball,"Handball",Category Banner,/images/sports/handball.jpg,Verified Unique Photo
+Sport,squash,"Squash",Category Banner,/images/sports/squash.jpg,Verified Unique Photo
+Sport,wrestling,"Wrestling",Category Banner,/images/sports/wrestling.jpg,Verified Unique Photo
+Sport,weightlifting,"Weightlifting",Category Banner,/images/sports/weightlifting.jpg,Verified Unique Photo
+Sport,archery,"Archery",Category Banner,/images/sports/archery.jpg,Verified Unique Photo
+Sport,skating,"Skating",Category Banner,/images/sports/skating.jpg,Verified Unique Photo
+Sport,yoga,"Yoga",Category Banner,/images/sports/yoga.jpg,Verified Unique Photo
+Sport,other-sports,"Other Sports",Category Banner,/images/sports/other-sports.jpg,Verified Unique Photo
+Product,101,"Pro Match Home Football Jersey","Football / Soccer - Clothing",/src/assets/images/studio_jersey_apparel_1797838121491.jpg,Verified Unique Photo
+Product,102,"Pitch Tempo Football Shorts","Football / Soccer - Clothing",/images/products/product_102.jpg,Verified Unique Photo
+Product,103,"Velocity FG Firm-Ground Football Boots","Football / Soccer - Footwear",/src/assets/images/studio_cleats_footwear_1797838125024.jpg,Verified Unique Photo
+Product,104,"Thermo-Bonded FIFA-Grade Match Football","Football / Soccer - Equipment",/src/assets/images/product_match_football_studio_1797837286161.jpg,Verified Unique Photo
+Product,105,"Apex Grip Pro Goalkeeper Gloves","Football / Soccer - Protective Gear",/images/products/product_105.jpg,Verified Unique Photo
+Product,106,"CarbonShield Slip-In Shin Guards","Football / Soccer - Protective Gear",/images/products/product_106.jpg,Verified Unique Photo
+Product,107,"GripZone Knee-High Football Socks","Football / Soccer - Accessories",/images/products/product_107.jpg,Verified Unique Photo
+Product,108,"Academy Full-Zip Football Tracksuit","Football / Soccer - Clothing",/images/products/product_108.jpg,Verified Unique Photo
+Product,109,"20-Piece High-Visibility Agility Disc Cones","Football / Soccer - Equipment",/images/products/product_109.jpg,Verified Unique Photo
+Product,110,"Pop-Up Fiberglass Training Goal (6ft x 4ft)","Football / Soccer - Equipment",/images/products/product_110.jpg,Verified Unique Photo
+Product,111,"Junior Striker Football Match Kit (Jersey + Shorts)","Football / Soccer - Team Kits",/src/assets/images/collection_kids_sportswear_1797837291685.jpg,Verified Unique Photo
+Product,112,"ThermoCore Long-Sleeve Compression Top","Football / Soccer - Clothing",/images/products/product_112.jpg,Verified Unique Photo
+Product,201,"CrestWillow Grade-1 English Willow Bat","Cricket - Equipment",/src/assets/images/product_cricket_bat_studio_1797837289341.jpg,Verified Unique Photo
+Product,202,"Kashmir Willow Power-Drive Cricket Bat","Cricket - Equipment",/images/products/product_202.jpg,Verified Unique Photo
+Product,203,"Titanium Grille Pro Cricket Batting Helmet","Cricket - Protective Gear",/src/assets/images/studio_cricket_helmet_1797838643101.jpg,Verified Unique Photo
+Product,204,"4-Piece Alum-Tanned Leather Match Ball","Cricket - Equipment",/src/assets/images/studio_cricket_ball_1797838643574.jpg,Verified Unique Photo
+Product,205,"FeatherLite Dual-Wing Batting Pads","Cricket - Protective Gear",/images/products/product_205.jpg,Verified Unique Photo
+Product,206,"Pittards Palm Split-Finger Batting Gloves","Cricket - Protective Gear",/images/products/product_206.jpg,Verified Unique Photo
+Product,207,"Pro Ash Wood Match Stumps & Bails Set","Cricket - Equipment",/images/products/product_207.jpg,Verified Unique Photo
+Product,208,"Wheelie 110L Team Cricket Kit Bag","Cricket - Accessories",/images/products/product_208.jpg,Verified Unique Photo
+Product,209,"Test Match Breathable Cricket Whites Shirt","Cricket - Clothing",/images/products/product_209.jpg,Verified Unique Photo
+Product,210,"Wide-Brim Umpire & Fielder Sun Hat","Cricket - Accessories",/images/products/product_210.jpg,Verified Unique Photo
+Product,211,"Junior Academy Complete Cricket Kit Set","Cricket - Team Kits",/images/products/product_211.jpg,Verified Unique Photo
+Product,212,"Women’s ODI Coloured Cricket Match Jersey","Cricket - Clothing",/images/products/product_212.jpg,Verified Unique Photo
+Product,301,"CourtMaster Pro Composite Basketball (Size 7)","Basketball - Equipment",/src/assets/images/studio_basketball_ball_1797838123569.jpg,Verified Unique Photo
+Product,302,"Skyline High-Top Court Basketball Shoes","Basketball - Footwear",/images/products/product_302.jpg,Verified Unique Photo
+Product,303,"Reversible Mesh Scrimmage Basketball Jersey","Basketball - Clothing",/images/products/product_303.jpg,Verified Unique Photo
+Product,304,"Hardwood 9-Inch Mesh Basketball Shorts","Basketball - Clothing",/images/products/product_304.jpg,Verified Unique Photo
+Product,305,"Polycarbonate Wall-Mount Basketball Hoop & Rim","Basketball - Equipment",/images/products/product_305.jpg,Verified Unique Photo
+Product,306,"HexPad Compression Basketball Knee Sleeves (Pair)","Basketball - Protective Gear",/images/products/product_306.jpg,Verified Unique Photo
+Product,307,"AeroFit Compression Basketball Tights","Basketball - Clothing",/images/products/product_307.jpg,Verified Unique Photo
+Product,308,"Youth Fast-Break Basketball Uniform Set","Basketball - Team Kits",/images/products/product_308.jpg,Verified Unique Photo
+Product,309,"CourtPack 45L Ball & Shoe Compartment Duffel","Basketball - Accessories",/images/products/product_309.jpg,Verified Unique Photo
+Product,310,"Cushioned Arch-Lock Crew Court Socks","Basketball - Accessories",/images/products/product_310.jpg,Verified Unique Photo
+Product,401,"NanoCarbon 82g Pro Badminton Racket","Badminton - Equipment",/src/assets/images/studio_racket_equipment_1797838122090.jpg,Verified Unique Photo
+Product,402,"Club Starter Graphite-Alloy Badminton Racket","Badminton - Equipment",/images/products/product_402.jpg,Verified Unique Photo
+Product,403,"Tour Grade Goose Feather Shuttlecocks (Tube of 12)","Badminton - Equipment",/images/products/product_403.jpg,Verified Unique Photo
+Product,404,"GumSole Lateral-Grip Badminton Court Shoes","Badminton - Footwear",/images/products/product_404.jpg,Verified Unique Photo
+Product,405,"AeroSwing Quick-Dry Badminton Polo Jersey","Badminton - Clothing",/images/products/product_405.jpg,Verified Unique Photo
+Product,406,"Women’s Pleated Court Skort with Inner Short","Badminton - Clothing",/images/products/product_406.jpg,Verified Unique Photo
+Product,407,"6-Racket Thermal-Lined Tournament Kit Bag","Badminton - Accessories",/images/products/product_407.jpg,Verified Unique Photo
+Product,408,"Tournament Braided Nylon Badminton Net (6.1m)","Badminton - Equipment",/images/products/product_408.jpg,Verified Unique Photo
+Product,409,"FeatherLight Court Badminton Shorts","Badminton - Clothing",/images/products/product_409.jpg,Verified Unique Photo
+Product,501,"TourSpin 300g Graphite Tennis Racket","Tennis - Equipment",/src/assets/images/studio_tennis_racket_1797838643460.jpg,Verified Unique Photo
+Product,502,"Pressurized Extra-Duty Championship Tennis Balls (4-Can)","Tennis - Equipment",/images/products/product_502.jpg,Verified Unique Photo
+Product,503,"HardCourt Glide Tennis Shoes","Tennis - Footwear",/images/products/product_503.jpg,Verified Unique Photo
+Product,504,"Baseline Perforated Tennis Polo Shirt","Tennis - Clothing",/images/products/product_504.jpg,Verified Unique Photo
+Product,505,"Grand Slam Pleated Tennis Skirt","Tennis - Clothing",/images/products/product_505.jpg,Verified Unique Photo
+Product,506,"Court Pocket Woven Tennis Shorts","Tennis - Clothing",/images/products/product_506.jpg,Verified Unique Photo
+Product,507,"9-Racket Tour Tennis Backpack & Duffel","Tennis - Accessories",/images/products/product_507.jpg,Verified Unique Photo
+Product,508,"FeatherVisor Mesh Tennis Cap","Tennis - Accessories",/images/products/product_508.jpg,Verified Unique Photo
+Product,509,"Warmup Woven Tennis Track Jacket","Tennis - Clothing",/images/products/product_509.jpg,Verified Unique Photo
+Product,601,"SpikePro 18-Panel Microfiber Indoor Volleyball","Volleyball - Equipment",/src/assets/images/studio_volleyball_ball_1797838644406.jpg,Verified Unique Photo
+Product,602,"DiveGuard Contoured Volleyball Knee Pads","Volleyball - Protective Gear",/images/products/product_602.jpg,Verified Unique Photo
+Product,603,"VerticalLift Court Volleyball Shoes","Volleyball - Footwear",/images/products/product_603.jpg,Verified Unique Photo
+Product,604,"Libero Breathable Match Volleyball Jersey","Volleyball - Clothing",/images/products/product_604.jpg,Verified Unique Photo
+Product,605,"4-Inch Compression Spandex Court Shorts","Volleyball - Clothing",/images/products/product_605.jpg,Verified Unique Photo
+Product,606,"Steel-Cable Regulation Volleyball Net (9.5m)","Volleyball - Equipment",/images/products/product_606.jpg,Verified Unique Photo
+Product,607,"Padded Passing Forearm Volleyball Sleeves","Volleyball - Protective Gear",/images/products/product_607.jpg,Verified Unique Photo
+Product,608,"Men’s Sleeveless Court Attack Jersey","Volleyball - Clothing",/images/products/product_608.jpg,Verified Unique Photo
+Product,701,"AeroStride Carbon-Plate Marathon Running Shoes","Running & Athletics - Footwear",/src/assets/images/product_running_shoes_studio_1797837290119.jpg,Verified Unique Photo
+Product,702,"Women’s CloudTempo Daily Road Trainers","Running & Athletics - Footwear",/images/products/product_702.jpg,Verified Unique Photo
+Product,703,"Sub-2 Ultralight Track & Marathon Singlet","Running & Athletics - Clothing",/images/products/product_703.jpg,Verified Unique Photo
+Product,704,"Split-Hem 3-Inch Track & Tempo Shorts","Running & Athletics - Clothing",/images/products/product_704.jpg,Verified Unique Photo
+Product,705,"Thermal Reflective Compression Running Tights","Running & Athletics - Clothing",/images/products/product_705.jpg,Verified Unique Photo
+Product,706,"Packable Ripstop Wind-Block Running Jacket","Running & Athletics - Clothing",/images/products/product_706.jpg,Verified Unique Photo
+Product,707,"100-Lap Split Memory Digital Track Stopwatch","Running & Athletics - Accessories",/images/products/product_707.jpg,Verified Unique Photo
+Product,708,"750ml Insulated Grip Sports Hydration Bottle","Running & Athletics - Accessories",/images/products/product_708.jpg,Verified Unique Photo
+Product,709,"Laser-Vented Ultralight Marathon Cap","Running & Athletics - Accessories",/images/products/product_709.jpg,Verified Unique Photo
+Product,710,"Adjustable 6-Piece Speed Hurdle Training Set","Running & Athletics - Equipment",/images/products/product_710.jpg,Verified Unique Photo
+Product,801,"Competition Cast-Iron Kettlebell (16kg)","Gym & Fitness - Equipment",/src/assets/images/studio_gym_kettlebell_1797838643585.jpg,Verified Unique Photo
+Product,802,"Rubber-Encased Hex Dumbbell Pair (10kg x 2)","Gym & Fitness - Equipment",/images/products/product_802.jpg,Verified Unique Photo
+Product,803,"5-Level Latex Resistance & Pull-Up Band Set","Gym & Fitness - Equipment",/images/products/product_803.jpg,Verified Unique Photo
+Product,804,"Women’s High-Impact Racerback Sports Bra","Gym & Fitness - Clothing",/images/products/product_804.jpg,Verified Unique Photo
+Product,805,"SculptLock High-Rise Training Leggings","Gym & Fitness - Clothing",/images/products/product_805.jpg,Verified Unique Photo
+Product,806,"DryMesh Raglan Gym Training T-Shirt","Gym & Fitness - Clothing",/images/products/product_806.jpg,Verified Unique Photo
+Product,807,"Stretch-Woven 7-Inch Lifting & Conditioning Shorts","Gym & Fitness - Clothing",/images/products/product_807.jpg,Verified Unique Photo
+Product,808,"10mm High-Density NBR Core Exercise Mat","Gym & Fitness - Equipment",/images/products/product_808.jpg,Verified Unique Photo
+Product,809,"40L Wet-Dry Ventilated Gym Training Duffel","Gym & Fitness - Accessories",/src/assets/images/studio_gym_weights_accessories_1797838125048.jpg,Verified Unique Photo
+Product,810,"ProGrip Padded Leather Weightlifting Gloves","Gym & Fitness - Protective Gear",/images/products/product_810.jpg,Verified Unique Photo
+Product,901,"Apex Leather Pro Sparring Boxing Gloves (14oz)","Boxing - Protective Gear",/src/assets/images/studio_boxing_gloves_1797838642737.jpg,Verified Unique Photo
+Product,902,"100lb Heavy-Duty Synthetic Leather Punching Bag","Boxing - Equipment",/images/products/product_902.jpg,Verified Unique Photo
+Product,903,"Open-Face Cheek Protector Boxing Headguard","Boxing - Protective Gear",/images/products/product_903.jpg,Verified Unique Photo
+Product,904,"4.5m Mexican-Style Stretch Cotton Hand Wraps (Pair)","Boxing - Accessories",/images/products/product_904.jpg,Verified Unique Photo
+Product,905,"Satin Ring Competition Boxing Trunks","Boxing - Clothing",/images/products/product_905.jpg,Verified Unique Photo
+Product,906,"Mid-Cut Canvas Ring Boxing Boots","Boxing - Footwear",/images/products/product_906.jpg,Verified Unique Photo
+Product,1001,"12oz Brushed Cotton Competition Karate Gi","Martial Arts - Clothing",/images/products/product_1001.jpg,Verified Unique Photo
+Product,1002,"Ribbed Diamond-Weave Taekwondo Dobok","Martial Arts - Clothing",/images/products/product_1002.jpg,Verified Unique Photo
+Product,1003,"8-Row Stitched Cotton Rank Martial Arts Belt","Martial Arts - Accessories",/images/products/product_1003.jpg,Verified Unique Photo
+Product,1004,"Molded Foam Shin & Instep Kickboxing Guards","Martial Arts - Protective Gear",/images/products/product_1004.jpg,Verified Unique Photo
+Product,1005,"Reversible Red/Blue Sparring Chest Protector","Martial Arts - Protective Gear",/images/products/product_1005.jpg,Verified Unique Photo
+Product,1006,"Curved Heavy-Strike Thai Kick Shield","Martial Arts - Equipment",/images/products/product_1006.jpg,Verified Unique Photo
+Product,1101,"85% Carbon Composite Field Hockey Stick","Hockey - Equipment",/images/products/product_1101.jpg,Verified Unique Photo
+Product,1102,"Dimpled Turf Match Field Hockey Ball (Pack of 3)","Hockey - Equipment",/images/products/product_1102.jpg,Verified Unique Photo
+Product,1103,"AstroGrip Water-Turf Field Hockey Shoes","Hockey - Footwear",/images/products/product_1103.jpg,Verified Unique Photo
+Product,1104,"Anatomical Hard-Shell Hockey Shin Guards","Hockey - Protective Gear",/images/products/product_1104.jpg,Verified Unique Photo
+Product,1105,"Turf Pro Sublimated Hockey Team Jersey","Hockey - Clothing",/images/products/product_1105.jpg,Verified Unique Photo
+Product,1106,"Women’s Match Field Hockey Skort","Hockey - Clothing",/images/products/product_1106.jpg,Verified Unique Photo
+Product,1107,"4-Stick Tour Field Hockey Kit Bag","Hockey - Accessories",/images/products/product_1107.jpg,Verified Unique Photo
+Product,1201,"Carbon 5-Ply ITTF Competition Table Tennis Bat","Table Tennis - Equipment",/images/products/product_1201.jpg,Verified Unique Photo
+Product,1202,"Seamless 3-Star 40+ ABS Table Tennis Balls (12-Pack)","Table Tennis - Equipment",/images/products/product_1202.jpg,Verified Unique Photo
+Product,1203,"Foldable 19mm Tournament Indoor Table Tennis Table","Table Tennis - Equipment",/images/products/product_1203.jpg,Verified Unique Photo
+Product,1204,"Rally Pro Breathable Table Tennis Shirt","Table Tennis - Clothing",/images/products/product_1204.jpg,Verified Unique Photo
+Product,1205,"Indoor Grip Low-Stack Table Tennis Shoes","Table Tennis - Footwear",/images/products/product_1205.jpg,Verified Unique Photo
+Product,1206,"Hard-Shell Dual Paddle & 3-Ball Zippered Case","Table Tennis - Accessories",/images/products/product_1206.jpg,Verified Unique Photo
+Product,1301,"HydroMirrored Anti-Fog Racing Swim Goggles","Swimming - Accessories",/images/products/product_1301.jpg,Verified Unique Photo
+Product,1302,"Men’s Chlorine-Resistant Endurance Swim Jammer","Swimming - Clothing",/images/products/product_1302.jpg,Verified Unique Photo
+Product,1303,"Women’s Pro Back Training One-Piece Swimsuit","Swimming - Clothing",/images/products/product_1303.jpg,Verified Unique Photo
+Product,1304,"Junior Squad Chlorine-Proof Swim Shorts & Cap","Swimming - Clothing",/images/products/product_1304.jpg,Verified Unique Photo
+Product,1305,"Short-Blade Silicone Swim Training Fins","Swimming - Equipment",/images/products/product_1305.jpg,Verified Unique Photo
+Product,1306,"Contoured High-Buoyancy EVA Swim Kickboard","Swimming - Equipment",/images/products/product_1306.jpg,Verified Unique Photo
+Product,1307,"Seamless Molded Silicone Racing Swim Cap","Swimming - Accessories",/images/products/product_1307.jpg,Verified Unique Photo
+Product,1401,"Hand-Stitched Pimpled Grip Match Rugby Ball (Size 5)","Rugby - Equipment",/images/products/product_1401.jpg,Verified Unique Photo
+Product,1402,"Triple-Stitched Heavyweight Match Rugby Jersey","Rugby - Clothing",/images/products/product_1402.jpg,Verified Unique Photo
+Product,1403,"Twill Reinforced Tackle Rugby Shorts","Rugby - Clothing",/images/products/product_1403.jpg,Verified Unique Photo
+Product,1404,"World-Rugby Spec Padded Scrum Headgear","Rugby - Protective Gear",/images/products/product_1404.jpg,Verified Unique Photo
+Product,1405,"8-Stud Soft-Ground Forward Rugby Boots","Rugby - Footwear",/images/products/product_1405.jpg,Verified Unique Photo
+Product,1406,"Padded Compression Shoulder & Sternum Top","Rugby - Protective Gear",/images/products/product_1406.jpg,Verified Unique Photo
+Product,1501,"Titanium Forged 10.5° Tour Golf Driver","Golf - Equipment",/images/products/product_1501.jpg,Verified Unique Photo
+Product,1502,"14-Way Divider Waterproof Golf Stand Bag","Golf - Accessories",/images/products/product_1502.jpg,Verified Unique Photo
+Product,1503,"3-Piece Cast Urethane Tour Golf Balls (12-Pack)","Golf - Equipment",/images/products/product_1503.jpg,Verified Unique Photo
+Product,1504,"Fairway 4-Way Stretch UV Golf Polo","Golf - Clothing",/images/products/product_1504.jpg,Verified Unique Photo
+Product,1505,"Spikeless Traction Waterproof Golf Shoes","Golf - Footwear",/images/products/product_1505.jpg,Verified Unique Photo
+Product,1506,"Cabretta Leather Tour Golf Glove (Left Hand)","Golf - Accessories",/images/products/product_1506.jpg,Verified Unique Photo
+Product,1601,"AeroVent 22-Port Road Cycling Helmet","Cycling - Protective Gear",/images/products/product_1601.jpg,Verified Unique Photo
+Product,1602,"Full-Zip 3-Pocket Aero Cycling Jersey","Cycling - Clothing",/images/products/product_1602.jpg,Verified Unique Photo
+Product,1603,"Multi-Density Chamois Endurance Bib Shorts","Cycling - Clothing",/images/products/product_1603.jpg,Verified Unique Photo
+Product,1604,"Women’s Padded Road Cycling Jersey & Short Set","Cycling - Clothing",/images/products/product_1604.jpg,Verified Unique Photo
+Product,1605,"Gel-Palm Half-Finger Road Cycling Gloves","Cycling - Accessories",/images/products/product_1605.jpg,Verified Unique Photo
+Product,1606,"Dual-Dial Carbon-Sole SPD-SL Road Shoes","Cycling - Footwear",/images/products/product_1606.jpg,Verified Unique Photo
+Product,1607,"700ml Cage-Fit Bike Bottle & Alloy Cage Pair","Cycling - Accessories",/images/products/product_1607.jpg,Verified Unique Photo
+Product,1701,"Pro League 4-Way Stretch Kabaddi Match Kit","Kabaddi - Team Kits",/images/products/product_1701.jpg,Verified Unique Photo
+Product,1702,"MatGrip Gum-Sole Kabaddi Court Shoes","Kabaddi - Footwear",/images/products/product_1702.jpg,Verified Unique Photo
+Product,1703,"MatShield Heavy-Duty Kabaddi Knee Pads","Kabaddi - Protective Gear",/images/products/product_1703.jpg,Verified Unique Photo
+Product,1704,"Grip-Free Tapered Kabaddi Compression Shorts","Kabaddi - Clothing",/images/products/product_1704.jpg,Verified Unique Photo
+Product,1801,"Sprint Chaser Sublimated Kho-Kho Team Uniform","Kho-Kho - Team Kits",/images/products/product_1801.jpg,Verified Unique Photo
+Product,1802,"TurfPivot Lightweight Kho-Kho Running Shoes","Kho-Kho - Footwear",/images/products/product_1802.jpg,Verified Unique Photo
+Product,1803,"DiveProtect Elbow & Knee Sleeve Combo","Kho-Kho - Protective Gear",/images/products/product_1803.jpg,Verified Unique Photo
+Product,1804,"Pole-Sprint Agility Cone & Marker Bundle","Kho-Kho - Equipment",/images/products/product_1804.jpg,Verified Unique Photo
+Product,1901,"BBCOR -3 Aerospace Alloy Baseball Bat (33"")","Baseball - Equipment",/images/products/product_1901.jpg,Verified Unique Photo
+Product,1902,"11.75"" Full-Grain Steerhide Infield Baseball Glove","Baseball - Equipment",/images/products/product_1902.jpg,Verified Unique Photo
+Product,1903,"Dual-Flap Matte ABS Baseball Batting Helmet","Baseball - Protective Gear",/images/products/product_1903.jpg,Verified Unique Photo
+Product,1904,"Piped Raglan Full-Button Baseball Jersey","Baseball - Clothing",/images/products/product_1904.jpg,Verified Unique Photo
+Product,1905,"Molded TPU Diamond Cleat Baseball Shoes","Baseball - Footwear",/images/products/product_1905.jpg,Verified Unique Photo
+Product,2001,"Fastpitch -10 Two-Piece Composite Softball Bat","Softball - Equipment",/images/products/product_2001.jpg,Verified Unique Photo
+Product,2002,"12-Inch Optic Yellow Leather Fastpitch Softballs (6-Pack)","Softball - Equipment",/images/products/product_2002.jpg,Verified Unique Photo
+Product,2003,"12.5"" Deep-Pocket Fastpitch Fielder Glove","Softball - Equipment",/images/products/product_2003.jpg,Verified Unique Photo
+Product,2004,"Women’s Sleeveless V-Neck Fastpitch Jersey","Softball - Clothing",/images/products/product_2004.jpg,Verified Unique Photo
+Product,2101,"IHF-Spec Grippy Textured Match Handball (Size 3)","Handball - Equipment",/images/products/product_2101.jpg,Verified Unique Photo
+Product,2102,"Stabilizer Indoor Court Handball Shoes","Handball - Footwear",/images/products/product_2102.jpg,Verified Unique Photo
+Product,2103,"Anti-Tear Stretch Court Handball Jersey","Handball - Clothing",/images/products/product_2103.jpg,Verified Unique Photo
+Product,2104,"Padded Compression Handball Elbow Guards","Handball - Protective Gear",/images/products/product_2104.jpg,Verified Unique Photo
+Product,2201,"125g Teardrop Carbon Monofilament Squash Racket","Squash - Equipment",/images/products/product_2201.jpg,Verified Unique Photo
+Product,2202,"Double-Yellow-Dot Pro Squash Balls (3-Ball Box)","Squash - Equipment",/images/products/product_2202.jpg,Verified Unique Photo
+Product,2203,"Anti-Fog Polycarbonate Court Squash Eyewear","Squash - Protective Gear",/images/products/product_2203.jpg,Verified Unique Photo
+Product,2204,"Non-Marking Gum-Sole Squash Court Shoes","Squash - Footwear",/images/products/product_2204.jpg,Verified Unique Photo
+Product,2301,"FILA-Cut Compression Lycra Wrestling Singlet","Wrestling - Clothing",/images/products/product_2301.jpg,Verified Unique Photo
+Product,2302,"Split-Sole Flexible Suede Mat Wrestling Shoes","Wrestling - Footwear",/images/products/product_2302.jpg,Verified Unique Photo
+Product,2303,"4-Strap Molded Cup Wrestling Ear Guard","Wrestling - Protective Gear",/images/products/product_2303.jpg,Verified Unique Photo
+Product,2304,"Gel-Core Shooter Sleeve Wrestling Knee Pad","Wrestling - Protective Gear",/images/products/product_2304.jpg,Verified Unique Photo
+Product,2401,"20kg Olympic Needle-Bearing Barbell & 100kg Bumper Set","Weightlifting - Equipment",/images/products/product_2401.jpg,Verified Unique Photo
+Product,2402,"22mm Elevated-Heel TPU Squat & Snatch Shoes","Weightlifting - Footwear",/images/products/product_2402.jpg,Verified Unique Photo
+Product,2403,"10mm Full-Grain Leather Lever Powerlifting Belt","Weightlifting - Protective Gear",/images/products/product_2403.jpg,Verified Unique Photo
+Product,2404,"24-Inch Heavy-Duty Cotton Wrist Wraps (Pair)","Weightlifting - Protective Gear",/images/products/product_2404.jpg,Verified Unique Photo
+Product,2405,"Competition Heavyweight Weightlifting Singlet","Weightlifting - Clothing",/images/products/product_2405.jpg,Verified Unique Photo
+Product,2501,"66"" CNC Alloy Takedown Recurve Bow (30lb)","Archery - Equipment",/images/products/product_2501.jpg,Verified Unique Photo
+Product,2502,"500-Spine Pure Carbon Target Arrows (12-Pack)","Archery - Equipment",/images/products/product_2502.jpg,Verified Unique Photo
+Product,2503,"Ventilated Dual-Strap Archery Arm Guard & Finger Tab","Archery - Protective Gear",/images/products/product_2503.jpg,Verified Unique Photo
+Product,2504,"3-Tube Adjustable Hip Arrow Quiver & Belt","Archery - Accessories",/images/products/product_2504.jpg,Verified Unique Photo
+Product,2601,"ABEC-9 Aluminum-Frame 84mm Fitness Inline Skates","Skating - Footwear",/images/products/product_2601.jpg,Verified Unique Photo
+Product,2602,"Size-Adjustable Kids 4-Size Inline Skates","Skating - Footwear",/images/products/product_2602.jpg,Verified Unique Photo
+Product,2603,"6-Piece Impact Skate Pad Set (Knee, Elbow & Wrist)","Skating - Protective Gear",/images/products/product_2603.jpg,Verified Unique Photo
+Product,2604,"CPSC Dual-Certified Urban Skate Helmet","Skating - Protective Gear",/images/products/product_2604.jpg,Verified Unique Photo
+Product,2701,"5mm Natural Tree-Rubber Alignment Yoga Mat","Yoga - Equipment",/images/products/product_2701.jpg,Verified Unique Photo
+Product,2702,"Women’s CloudSoft High-Waist Flow Leggings","Yoga - Clothing",/images/products/product_2702.jpg,Verified Unique Photo
+Product,2703,"Longline Studio Flow Yoga Sports Bra","Yoga - Clothing",/images/products/product_2703.jpg,Verified Unique Photo
+Product,2704,"2.5m Organic Cotton D-Ring Yoga Stretching Strap","Yoga - Accessories",/images/products/product_2704.jpg,Verified Unique Photo
+Product,2705,"High-Density Portuguese Cork Yoga Blocks (Pair)","Yoga - Equipment",/images/products/product_2705.jpg,Verified Unique Photo
+Product,2801,"12-Pack Breathable Mesh Team Scrimmage Bibs","Other Sports - Team Kits",/images/products/product_2801.jpg,Verified Unique Photo
+Product,2802,"All-Weather Academy Coach & Team Tracksuit","Other Sports - Clothing",/images/products/product_2802.jpg,Verified Unique Photo
+Product,2803,"90L School & Club Multi-Sport Equipment Holdall","Other Sports - Accessories",/images/products/product_2803.jpg,Verified Unique Photo
+Product,2804,"Pro Referee Timing & Lap Memory Coach Kit","Other Sports - Accessories",/images/products/product_2804.jpg,Verified Unique Photo

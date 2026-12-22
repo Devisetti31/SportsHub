@@ -1,0 +1,1470 @@
+# SPORTS HUB – PREMIUM 3D IMMERSIVE SPORTS BUSINESS WEBSITE
+
+## 1. PROJECT OBJECTIVE
+
+Act as a world-class creative director, premium sports brand UI/UX designer, 3D web experience designer, and senior React.js developer.
+
+Redesign my existing static React sports business website into a premium, futuristic, visually impressive, 3D immersive sportswear and sports equipment shopping experience.
+
+The business provides:
+
+- Sports clothing for Men, Women, and Kids.
+- Customized sports jerseys.
+- Customized team uniforms.
+- Professional sports equipment.
+- Sports footwear.
+- Training equipment.
+- Protective gear.
+- Sports accessories.
+- Bulk team orders.
+- School, college, academy, and club sports merchandise.
+
+### Existing technology stack
+
+- React.js
+- Vite
+- JavaScript
+- Tailwind CSS or modular CSS
+- React Router DOM
+- Zustand or Context API
+- Lucide React
+
+This is a STATIC FRONTEND PROJECT.
+
+Do not introduce any backend, database, Python, FastAPI, Express, or server-side functionality.
+
+All existing business functionality must remain unchanged.
+
+IMPORTANT: This is strictly a visual redesign. Do not rebuild the application from scratch or remove existing working features.
+
+==================================================
+2. DESIGN IDENTITY – RED & CARBON BLACK
+==================================================
+
+Create a premium sports brand identity inspired by professional athletic retail and high-performance sportswear aesthetics.
+
+The website should communicate:
+
+- Strength.
+- Speed.
+- Performance.
+- Confidence.
+- Competition.
+- Professionalism.
+- Premium quality.
+- Athletic energy.
+
+Use a dominant carbon-black interface with powerful red accents and clean white product surfaces.
+
+### EXACT COLOR PALETTE
+
+PRIMARY COLORS:
+
+Carbon Black: #151515
+Dark Charcoal: #252525
+Deep Graphite: #303030
+Racing Red: #D62828
+Bright Red: #F04B45
+
+SUPPORTING COLORS:
+
+White: #FFFFFF
+Off White: #F5F5F5
+Light Grey: #E8E8E8
+Medium Grey: #888888
+Dark Grey: #666666
+
+ACCENT COLORS:
+
+Deep Crimson: #A91D25
+Soft Red: #FF7777
+Pale Red: #FCE7E7
+
+STATUS COLORS:
+
+Success: #238B57
+Warning: #E9A23B
+Error: #D62828
+Information: #2878C7
+
+### COLOR USAGE RULES
+
+- Use Carbon Black for premium hero sections and dark navigation.
+- Use Dark Charcoal for dark cards and footer backgrounds.
+- Use Racing Red for primary buttons, active navigation, and important CTAs.
+- Use Bright Red for hover states and highlighted elements.
+- Use White for product cards and content sections.
+- Use Off White for secondary page backgrounds.
+- Use Light Grey for borders and dividers.
+- Use Deep Crimson for subtle decorative elements.
+
+Avoid using bright red everywhere.
+
+Red should be an accent color, not the entire website background.
+
+Maintain excellent text contrast.
+
+==================================================
+3. CSS DESIGN SYSTEM
+==================================================
+
+Create a global CSS design system.
+
+Use the following CSS variables:
+
+:root {
+  --primary: #D62828;
+  --primary-hover: #B91F25;
+  --secondary: #F04B45;
+  --accent: #A91D25;
+
+  --background: #F5F5F5;
+  --surface: #FFFFFF;
+  --surface-dark: #252525;
+
+  --dark: #151515;
+  --dark-secondary: #252525;
+  --dark-tertiary: #303030;
+
+  --text-primary: #151515;
+  --text-secondary: #666666;
+  --text-muted: #888888;
+  --text-light: #FFFFFF;
+
+  --border: #E5E5E5;
+  --border-dark: #3A3A3A;
+
+  --success: #238B57;
+  --warning: #E9A23B;
+  --error: #D62828;
+
+  --red-gradient:
+    linear-gradient(135deg, #A91D25, #D62828, #F04B45);
+
+  --dark-gradient:
+    linear-gradient(135deg, #151515, #252525);
+
+  --shadow-card:
+    0 8px 28px rgba(0, 0, 0, 0.08);
+
+  --shadow-dark:
+    0 15px 45px rgba(0, 0, 0, 0.25);
+
+  --shadow-red:
+    0 10px 35px rgba(214, 40, 40, 0.18);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 26px;
+
+  --transition-fast: 180ms ease;
+  --transition-normal: 300ms ease;
+  --transition-smooth:
+    500ms cubic-bezier(0.22, 1, 0.36, 1);
+
+  --container-width: 1440px;
+}
+
+Use these variables consistently throughout the application.
+
+Do not hardcode unrelated colors in individual components.
+
+==================================================
+4. TYPOGRAPHY SYSTEM
+==================================================
+
+Use premium athletic typography.
+
+Recommended fonts:
+
+Primary font: Inter
+Display font: Oswald
+Alternative display font: Bebas Neue
+
+Use:
+
+- Oswald for bold athletic hero headings.
+- Inter for navigation, descriptions, and body text.
+- Bebas Neue for selected promotional headings and numbers.
+
+Typography hierarchy:
+
+Hero title:
+- Extra bold.
+- Uppercase.
+- Large.
+- Tight letter spacing.
+
+Section headings:
+- Bold.
+- Strong visual hierarchy.
+- Uppercase where appropriate.
+
+Product names:
+- Medium or semibold.
+
+Prices:
+- Bold and easy to scan.
+
+Buttons:
+- Semibold.
+- Short action-oriented labels.
+
+Use responsive typography:
+
+font-size: clamp(2.5rem, 6vw, 6.5rem);
+
+Maintain readability on mobile devices.
+
+==================================================
+5. GLOBAL WEBSITE LAYOUT
+==================================================
+
+Create a professional premium sports retail layout.
+
+### ANNOUNCEMENT BAR
+
+Use a compact racing-red or carbon-black strip.
+
+Messages:
+
+- Premium Sportswear & Equipment.
+- Customized Team Jerseys Available.
+- Bulk Team Orders Welcome.
+- Gear Up for Every Game.
+
+Use subtle text transitions.
+
+### MAIN NAVIGATION
+
+Create a premium dark navigation bar.
+
+Left:
+- Sports Hub logo.
+- Brand symbol.
+
+Center navigation:
+
+HOME
+ALL SPORTS
+MEN
+WOMEN
+KIDS
+CUSTOM JERSEYS
+EQUIPMENT
+ABOUT
+
+Right:
+
+- Search.
+- Wishlist.
+- Shopping cart.
+- Contact / WhatsApp.
+
+Navigation interactions:
+
+- Sticky header.
+- Mega menu.
+- Sports category dropdown.
+- Search overlay.
+- Cart item count.
+- Wishlist item count.
+- Smooth dropdown transitions.
+
+Use a carbon-black background with white text and racing-red active states.
+
+==================================================
+6. HOMEPAGE – PREMIUM 3D SPORTS EXPERIENCE
+==================================================
+
+Create a visually powerful homepage.
+
+### SECTION 1: IMMERSIVE HERO
+
+Design a full-screen or large editorial hero section.
+
+Background:
+- Dark carbon black.
+- Professional sports photography.
+- Athlete wearing premium sportswear.
+- Dynamic lighting.
+- Subtle red light accents.
+- Layered depth.
+
+Main headline:
+
+"GEAR UP.
+PLAY HARD.
+WIN BIG."
+
+Supporting description:
+
+"Performance meets passion. Discover premium sportswear, professional equipment, and customized team uniforms for every game."
+
+CTA BUTTONS:
+
+- EXPLORE SPORTS
+- CUSTOMIZE YOUR JERSEY
+
+3D elements:
+
+- Floating sports equipment.
+- Layered product imagery.
+- Subtle parallax.
+- Perspective-based image movement.
+- Animated red accent lines.
+- Smooth hero transitions.
+- Depth-based shadows.
+
+Keep the hero visually impressive but avoid excessive decoration.
+
+### SECTION 2: SPORTS CATEGORY SHOWCASE
+
+Display attractive cards for:
+
+- Cricket.
+- Football.
+- Basketball.
+- Badminton.
+- Tennis.
+- Volleyball.
+- Gym & Fitness.
+- Running.
+- Boxing.
+- Hockey.
+- Swimming.
+- Cycling.
+
+Each category card must include:
+
+- Unique sport-specific image.
+- Sport name.
+- Short description.
+- Explore button.
+- Subtle image zoom.
+- 3D hover elevation.
+- Red accent overlay.
+
+### SECTION 3: FEATURED PRODUCTS
+
+Display dynamically from the existing local product data.
+
+Categories:
+
+- Best Sellers.
+- New Arrivals.
+- Trending Sportswear.
+- Professional Equipment.
+- Premium Footwear.
+
+Product cards must have unique relevant images.
+
+### SECTION 4: CUSTOM SPORTSWEAR PROMOTION
+
+Create a large carbon-black promotional section.
+
+Headline:
+
+"YOUR TEAM.
+YOUR COLORS.
+YOUR IDENTITY."
+
+Description:
+
+"Create custom sports uniforms designed for your team, academy, college, or club."
+
+CTA:
+
+DESIGN YOUR JERSEY
+
+Use a visually striking custom jersey image with a subtle 3D perspective.
+
+### SECTION 5: MEN'S SPORTS COLLECTION
+
+Show premium sportswear for men.
+
+### SECTION 6: WOMEN'S SPORTS COLLECTION
+
+Show performance wear for women.
+
+### SECTION 7: KIDS' SPORTS COLLECTION
+
+Show children's sports uniforms and sports equipment.
+
+### SECTION 8: EQUIPMENT COLLECTION
+
+Display sport-specific equipment.
+
+### SECTION 9: BULK TEAM ORDERS
+
+Promote:
+
+- School uniforms.
+- College team uniforms.
+- Sports academies.
+- Professional clubs.
+- Corporate sportswear.
+
+### SECTION 10: WHY CHOOSE US
+
+Benefits:
+
+- Premium Materials.
+- Quality Sports Equipment.
+- Custom Teamwear.
+- Multiple Sports.
+- Bulk Order Support.
+- Customer Assistance.
+
+### SECTION 11: TESTIMONIALS
+
+Display professional-looking customer testimonials.
+
+### SECTION 12: FOOTER
+
+Create a complete carbon-black footer.
+
+Include:
+
+- Brand details.
+- Sports categories.
+- Clothing collections.
+- Customization services.
+- Customer support.
+- Contact information.
+- Social media.
+- Business policies.
+
+==================================================
+7. SPORTS CATEGORY PAGES
+==================================================
+
+Create dedicated category pages for all sports.
+
+MAJOR SPORTS:
+
+1. Cricket.
+2. Football / Soccer.
+3. Basketball.
+4. Badminton.
+5. Tennis.
+6. Volleyball.
+7. Running and Athletics.
+8. Gym and Fitness.
+9. Boxing.
+10. Martial Arts.
+11. Hockey.
+12. Table Tennis.
+13. Swimming.
+14. Rugby.
+15. Golf.
+16. Cycling.
+17. Kabaddi.
+18. Kho-Kho.
+19. Baseball.
+20. Softball.
+21. Handball.
+22. Squash.
+23. Wrestling.
+24. Weightlifting.
+25. Archery.
+26. Skating.
+27. Yoga.
+28. Other Sports.
+
+Every category page must have:
+
+- Sport-specific hero image.
+- Sport title.
+- Sport description.
+- Relevant products.
+- Clothing collection.
+- Equipment collection.
+- Footwear.
+- Accessories.
+- Protective gear.
+- Related collections.
+
+Use sport-specific banners and product photography.
+
+Do not use the same image for every sport.
+
+==================================================
+8. COMPLETE SPORTS PRODUCT CATALOGUE
+==================================================
+
+Create a detailed product discovery experience.
+
+Every sport must have dedicated products.
+
+CRICKET:
+
+Clothing:
+- Cricket jerseys.
+- Cricket trousers.
+- Cricket whites.
+- Cricket training T-shirts.
+- Cricket caps.
+- Team uniforms.
+
+Equipment:
+- English willow bats.
+- Kashmir willow bats.
+- Tennis cricket bats.
+- Leather cricket balls.
+- Tennis cricket balls.
+- Batting gloves.
+- Batting pads.
+- Cricket helmets.
+- Thigh guards.
+- Abdominal guards.
+- Chest guards.
+- Arm guards.
+- Wicketkeeping gloves.
+- Wicketkeeping pads.
+- Stumps.
+- Bails.
+- Bat grips.
+- Cricket kit bags.
+- Batting practice nets.
+
+FOOTBALL:
+
+Clothing:
+- Football jerseys.
+- Football shorts.
+- Goalkeeper kits.
+- Training shirts.
+- Team kits.
+- Football socks.
+- Compression wear.
+
+Equipment:
+- Match footballs.
+- Training footballs.
+- Football boots.
+- Goalkeeper gloves.
+- Shin guards.
+- Goal nets.
+- Training cones.
+- Agility ladders.
+- Training bibs.
+- Captain armbands.
+- Ball pumps.
+
+BASKETBALL:
+
+Clothing:
+- Basketball jerseys.
+- Basketball shorts.
+- Reversible uniforms.
+- Compression shirts.
+- Compression tights.
+
+Equipment:
+- Basketballs.
+- Basketball shoes.
+- Hoops.
+- Nets.
+- Knee pads.
+- Elbow sleeves.
+- Ankle supports.
+- Ball pumps.
+
+BADMINTON:
+
+Clothing:
+- Badminton jerseys.
+- Badminton shorts.
+- Badminton skirts.
+- Training shirts.
+
+Equipment:
+- Badminton rackets.
+- Professional rackets.
+- Beginner rackets.
+- Feather shuttlecocks.
+- Nylon shuttlecocks.
+- Badminton shoes.
+- Racket grips.
+- Strings.
+- Racket bags.
+- Nets.
+- Wristbands.
+
+TENNIS:
+
+Clothing:
+- Tennis shirts.
+- Tennis shorts.
+- Tennis skirts.
+- Tennis dresses.
+- Tennis jackets.
+
+Equipment:
+- Tennis rackets.
+- Tennis balls.
+- Tennis shoes.
+- Racket bags.
+- Racket grips.
+- Strings.
+- Tennis nets.
+- Headbands.
+- Wristbands.
+
+VOLLEYBALL:
+
+- Volleyball jerseys.
+- Volleyball shorts.
+- Volleyball shoes.
+- Volleyballs.
+- Volleyball nets.
+- Knee pads.
+- Elbow pads.
+- Ankle supports.
+- Arm sleeves.
+- Training equipment.
+
+RUNNING & ATHLETICS:
+
+Clothing:
+- Running T-shirts.
+- Running shorts.
+- Running singlets.
+- Running jackets.
+- Running tights.
+- Sports bras.
+- Compression wear.
+- Track pants.
+
+Equipment:
+- Running shoes.
+- Running socks.
+- Running caps.
+- Hydration belts.
+- Sports bottles.
+- Stopwatches.
+- Starting blocks.
+- Relay batons.
+- Hurdles.
+- Bib numbers.
+
+GYM & FITNESS:
+
+Clothing:
+- Gym T-shirts.
+- Gym vests.
+- Gym shorts.
+- Gym leggings.
+- Sports bras.
+- Compression clothing.
+- Tracksuits.
+- Training jackets.
+
+Equipment:
+- Dumbbells.
+- Kettlebells.
+- Barbells.
+- Weight plates.
+- Resistance bands.
+- Skipping ropes.
+- Yoga mats.
+- Foam rollers.
+- Gym gloves.
+- Weightlifting belts.
+- Wrist wraps.
+- Ankle straps.
+- Gym bags.
+- Pull-up bars.
+- Push-up bars.
+
+BOXING & MARTIAL ARTS:
+
+- Boxing gloves.
+- Training gloves.
+- Hand wraps.
+- Punching bags.
+- Focus mitts.
+- Headguards.
+- Mouthguards.
+- Shin guards.
+- Chest protectors.
+- Boxing shorts.
+- Karate uniforms.
+- Taekwondo uniforms.
+- Martial arts belts.
+
+HOCKEY:
+
+- Hockey sticks.
+- Hockey balls.
+- Hockey jerseys.
+- Hockey shorts.
+- Hockey shoes.
+- Shin guards.
+- Hockey gloves.
+- Mouthguards.
+- Goalkeeper pads.
+- Helmets.
+- Hockey bags.
+
+TABLE TENNIS:
+
+- Table tennis bats.
+- Table tennis balls.
+- Tables.
+- Nets.
+- Shoes.
+- Jerseys.
+- Shorts.
+- Racket covers.
+- Replacement rubbers.
+- Ball baskets.
+
+SWIMMING:
+
+- Men's swimwear.
+- Women's swimsuits.
+- Kids' swimwear.
+- Swim caps.
+- Swimming goggles.
+- Swimming fins.
+- Kickboards.
+- Pull buoys.
+- Snorkels.
+- Nose clips.
+- Earplugs.
+- Swimming towels.
+
+RUGBY:
+
+- Rugby jerseys.
+- Rugby shorts.
+- Rugby balls.
+- Rugby boots.
+- Rugby socks.
+- Scrum caps.
+- Shoulder pads.
+- Mouthguards.
+- Training shields.
+
+GOLF:
+
+- Golf clubs.
+- Golf balls.
+- Golf gloves.
+- Golf shoes.
+- Golf polos.
+- Golf trousers.
+- Golf caps.
+- Golf bags.
+- Golf tees.
+- Ball markers.
+- Golf umbrellas.
+- Rangefinders.
+
+CYCLING:
+
+- Cycling jerseys.
+- Cycling shorts.
+- Cycling bibs.
+- Cycling jackets.
+- Cycling helmets.
+- Cycling gloves.
+- Cycling shoes.
+- Cycling sunglasses.
+- Cycling socks.
+- Water bottles.
+- Bottle cages.
+- Bike lights.
+- Repair kits.
+
+ADDITIONAL SPORTS:
+
+Also include relevant collections for:
+
+- Kabaddi.
+- Kho-Kho.
+- Baseball.
+- Softball.
+- Handball.
+- Squash.
+- Wrestling.
+- Weightlifting.
+- Archery.
+- Skating.
+- Yoga.
+
+Each sport must show relevant clothing, footwear, equipment, accessories, and protective gear where applicable.
+
+==================================================
+9. PRODUCT IMAGE REQUIREMENTS
+==================================================
+
+This is a critical requirement.
+
+EVERY INDIVIDUAL PRODUCT MUST HAVE ITS OWN RELEVANT IMAGE.
+
+Examples:
+
+- Cricket bat: show a cricket bat.
+- Cricket helmet: show a cricket helmet.
+- Batting gloves: show batting gloves.
+- Football: show a football.
+- Football boots: show football boots.
+- Basketball: show a basketball.
+- Badminton racket: show a badminton racket.
+- Boxing gloves: show boxing gloves.
+- Swimming goggles: show swimming goggles.
+- Yoga mat: show a yoga mat.
+- Cycling helmet: show a cycling helmet.
+- Dumbbells: show dumbbells.
+
+Never reuse unrelated images.
+
+Never display a football image for a cricket product.
+
+Never use a generic athlete image as the image for every equipment item.
+
+Use a centralized product data file.
+
+Example:
+
+{
+  id: 1,
+  name: "Professional Cricket Bat",
+  sport: "Cricket",
+  category: "Equipment",
+  image: "/images/products/cricket/professional-cricket-bat.webp"
+}
+
+{
+  id: 2,
+  name: "Cricket Batting Helmet",
+  sport: "Cricket",
+  category: "Protective Equipment",
+  image: "/images/products/cricket/cricket-batting-helmet.webp"
+}
+
+{
+  id: 3,
+  name: "Professional Football Boots",
+  sport: "Football",
+  category: "Footwear",
+  image: "/images/products/football/professional-football-boots.webp"
+}
+
+IMAGE DESIGN:
+
+- Professional studio product photography.
+- Dark or neutral studio backgrounds where appropriate.
+- High-resolution product details.
+- Consistent aspect ratios.
+- Proper product framing.
+- Optimized WebP or AVIF.
+- Descriptive alt text.
+- Lazy loading.
+- Image fallback handling.
+
+Aim for 8–12 or more distinct products per major sport, with individual relevant images.
+
+Verify all image references before project completion.
+
+==================================================
+10. MEN, WOMEN AND KIDS COLLECTIONS
+==================================================
+
+Create visually distinct shopping collections.
+
+MEN:
+
+- Sports T-shirts.
+- Football jerseys.
+- Cricket jerseys.
+- Basketball jerseys.
+- Gym vests.
+- Running shorts.
+- Track pants.
+- Compression wear.
+- Tracksuits.
+- Sports jackets.
+- Sports footwear.
+
+WOMEN:
+
+- Sports T-shirts.
+- Sports bras.
+- Leggings.
+- Running shorts.
+- Yoga wear.
+- Gym wear.
+- Tennis skirts.
+- Sports dresses.
+- Tracksuits.
+- Compression wear.
+- Sports jackets.
+- Sports footwear.
+
+KIDS:
+
+- Kids' sports T-shirts.
+- Football kits.
+- Cricket uniforms.
+- Basketball kits.
+- Tracksuits.
+- Shorts.
+- Sports shoes.
+- Training uniforms.
+- Protective equipment.
+
+Use dedicated photography and age-appropriate product presentation.
+
+==================================================
+11. CUSTOMIZED SPORTSWEAR
+==================================================
+
+This is a major business feature.
+
+Create an immersive CUSTOM JERSEY DESIGN STUDIO.
+
+Promotional heading:
+
+"CREATE YOUR TEAM IDENTITY"
+
+Supporting text:
+
+"Your team. Your colors. Your design. Create customized uniforms for every sport."
+
+Include customization options:
+
+- Choose sport.
+- Choose jersey type.
+- Select men, women, or kids.
+- Select fabric.
+- Select base color.
+- Select secondary color.
+- Select collar.
+- Select sleeve style.
+- Enter team name.
+- Enter player name.
+- Enter jersey number.
+- Upload team logo.
+- Upload reference design.
+- Select sizes.
+- Enter quantities.
+- Add special requirements.
+
+Support:
+
+- Cricket uniforms.
+- Football kits.
+- Basketball uniforms.
+- Volleyball jerseys.
+- Badminton teamwear.
+- Kabaddi uniforms.
+- School sports uniforms.
+- College teamwear.
+- Academy uniforms.
+- Corporate sportswear.
+
+### 3D JERSEY PREVIEW
+
+Create an interactive customization preview using React and CSS.
+
+Show:
+
+- Front jersey.
+- Back jersey.
+- Selected base color.
+- Secondary color.
+- Team logo.
+- Player name.
+- Jersey number.
+
+Use CSS perspective and smooth transitions.
+
+Allow users to modify the jersey colors and preview the changes instantly.
+
+Use a dark studio-style preview panel with subtle red lighting.
+
+Include a REQUEST QUOTATION button.
+
+The preview must remain functional on mobile devices.
+
+==================================================
+12. PRODUCT LISTING PAGE
+==================================================
+
+Create a premium product listing page.
+
+Layout:
+
+- Breadcrumbs.
+- Sport title.
+- Category description.
+- Product count.
+- Filter sidebar.
+- Sorting dropdown.
+- Responsive product grid.
+
+Filters:
+
+- Sport.
+- Product type.
+- Clothing.
+- Footwear.
+- Equipment.
+- Accessories.
+- Protective gear.
+- Men.
+- Women.
+- Kids.
+- Size.
+- Color.
+- Brand.
+- Price.
+- Rating.
+
+Sorting:
+
+- Price low to high.
+- Price high to low.
+- New arrivals.
+- Popular products.
+- Highest rated.
+- Best discounts.
+
+Product cards:
+
+- Unique product image.
+- Product name.
+- Category.
+- Sport label.
+- Price.
+- Discount.
+- Rating.
+- Wishlist icon.
+- Quick view.
+- Add to cart.
+
+Use a clean product card with white background and subtle elevation.
+
+On hover:
+
+- Slight image zoom.
+- Card elevation.
+- Red accent border.
+- Smooth button transition.
+
+==================================================
+13. PRODUCT DETAILS PAGE
+==================================================
+
+Create a premium product presentation.
+
+Left section:
+
+- Large product image.
+- Thumbnail gallery.
+- Image zoom.
+- Multiple angles where available.
+
+Right section:
+
+- Product name.
+- Sport category.
+- SKU.
+- Price.
+- Discount.
+- Rating.
+- Product description.
+- Size selection.
+- Color selection.
+- Quantity.
+- Availability.
+- Add to cart.
+- Add to wishlist.
+- Bulk quotation.
+
+Below:
+
+- Product specifications.
+- Features.
+- Product description.
+- Related products.
+- Frequently bought together.
+
+Maintain consistent image quality and proportions.
+
+==================================================
+14. SHOPPING CART AND WISHLIST
+==================================================
+
+CART PAGE:
+
+- Product thumbnail.
+- Product name.
+- Sport category.
+- Selected size.
+- Selected color.
+- Quantity controls.
+- Price.
+- Remove item.
+- Subtotal.
+- Discount.
+- Coupon.
+- Final total.
+
+Design a professional two-column cart layout.
+
+Use white cards on a light-grey background.
+
+WISHLIST:
+
+- Product images.
+- Product name.
+- Price.
+- Stock status.
+- Move to cart.
+- Remove from wishlist.
+
+Include attractive empty states.
+
+Preserve existing React state and localStorage functionality.
+
+==================================================
+15. BULK ORDER AND TEAM UNIFORM PAGE
+==================================================
+
+Create a premium business enquiry page.
+
+Heading:
+
+"OUTFIT YOUR ENTIRE TEAM"
+
+Include:
+
+- School team uniforms.
+- College team uniforms.
+- Sports academy uniforms.
+- Professional club uniforms.
+- Corporate teamwear.
+- Tournament merchandise.
+
+Enquiry form:
+
+- Organization name.
+- Contact person.
+- Sport.
+- Product type.
+- Quantity.
+- Sizes.
+- Customization requirements.
+- Delivery location.
+- Email.
+- Phone number.
+- Additional message.
+
+Use the existing enquiry submission behavior.
+
+If the existing implementation uses WhatsApp, preserve it.
+
+Do not claim an enquiry has become a confirmed order.
+
+==================================================
+16. ABOUT AND CONTACT PAGES
+==================================================
+
+ABOUT PAGE:
+
+- Brand introduction.
+- Mission.
+- Vision.
+- Sports coverage.
+- Quality commitment.
+- Customization services.
+- Teamwear solutions.
+
+CONTACT PAGE:
+
+- Contact information.
+- Business location.
+- Phone.
+- Email.
+- WhatsApp.
+- Business hours.
+- Contact form.
+- Map section if already configured.
+
+Use existing business details.
+
+Do not invent contact information or addresses.
+
+==================================================
+17. ADMIN DEMONSTRATION DASHBOARD
+==================================================
+
+If the existing project contains a frontend-only admin dashboard, redesign it without removing its existing features.
+
+Use a premium professional dashboard layout.
+
+Sidebar:
+
+- Dashboard.
+- Products.
+- Sports.
+- Categories.
+- Customization enquiries.
+- Bulk orders.
+- Customers.
+- Reports.
+- Settings.
+
+Dashboard cards:
+
+- Total Products.
+- Total Sports Categories.
+- Total Enquiries.
+- Total Team Orders.
+- Featured Products.
+
+Charts and tables should use existing local demo data.
+
+Maintain all existing local React state and localStorage behavior.
+
+Do not introduce fake backend integrations.
+
+==================================================
+18. PREMIUM 3D IMMERSIVE VISUAL EFFECTS
+==================================================
+
+Use 3D elements strategically.
+
+Recommended effects:
+
+1. Perspective-based product cards.
+2. 3D product image hover.
+3. Floating sports equipment.
+4. Layered hero imagery.
+5. Parallax backgrounds.
+6. Animated red accent lighting.
+7. Depth-based shadows.
+8. Glass-like overlays.
+9. Smooth page transitions.
+10. Interactive jersey preview.
+11. 3D promotional banners.
+12. Scroll-triggered animations.
+
+Recommended libraries:
+
+- Framer Motion.
+- React Three Fiber.
+- Three.js.
+- CSS transforms.
+
+Use Three.js only where genuine 3D adds value.
+
+Avoid heavy 3D scenes across every page.
+
+The site must remain fast.
+
+==================================================
+19. MICRO-INTERACTIONS
+==================================================
+
+Add:
+
+- Animated CTA buttons.
+- Red hover highlights.
+- Smooth navigation transitions.
+- Product card elevation.
+- Cart icon animation.
+- Wishlist heart animation.
+- Image gallery transitions.
+- Loading skeletons.
+- Toast notifications.
+- Modal animations.
+- Smooth scrolling.
+- Section reveal animations.
+
+Use subtle and professional motion.
+
+Respect reduced-motion accessibility preferences.
+
+==================================================
+20. RESPONSIVE DESIGN
+==================================================
+
+Support all screen sizes.
+
+DESKTOP:
+
+- Full navigation.
+- Multi-column product grids.
+- Sidebar filters.
+- Large hero images.
+- Immersive product galleries.
+
+TABLET:
+
+- Compact navigation.
+- Two or three product columns.
+- Collapsible filter panel.
+- Responsive banners.
+
+MOBILE:
+
+- Compact header.
+- Mobile menu.
+- One or two product columns.
+- Touch-friendly controls.
+- Responsive customization preview.
+- Full-width buttons.
+- Mobile-friendly cart.
+- Responsive product galleries.
+
+No horizontal overflow.
+
+Maintain readability and usability.
+
+==================================================
+21. IMAGE OPTIMIZATION AND PERFORMANCE
+==================================================
+
+- Use WebP and AVIF.
+- Lazy-load product images.
+- Add image dimensions.
+- Use responsive image sources.
+- Optimize large banners.
+- Implement skeleton placeholders.
+- Use local assets wherever possible.
+- Avoid broken external image URLs.
+- Avoid unnecessary image downloads.
+- Use route-based lazy loading.
+- Use React.memo only where beneficial.
+- Keep JavaScript bundles efficient.
+
+Do not sacrifice the unique product-image requirement for performance.
+
+==================================================
+22. FUNCTIONALITY PRESERVATION – STRICT RULES
+==================================================
+
+Before redesigning, inspect the entire existing React project.
+
+Identify:
+
+- All existing pages.
+- Components.
+- Routes.
+- Product data.
+- Sports data.
+- Cart functionality.
+- Wishlist functionality.
+- Search.
+- Filters.
+- Sorting.
+- Customization features.
+- LocalStorage usage.
+- Admin demo functionality.
+- WhatsApp enquiry integration.
+
+DO NOT:
+
+- Remove existing routes.
+- Remove product information.
+- Change existing product IDs.
+- Break cart functionality.
+- Change cart calculations.
+- Remove wishlist functionality.
+- Break customization forms.
+- Remove WhatsApp enquiry links.
+- Remove existing filters.
+- Replace working functionality with static buttons.
+- Add a backend or database.
+- Introduce unnecessary dependencies.
+
+Preserve the existing data structures and state management wherever possible.
+
+Only modify:
+
+- CSS.
+- Layouts.
+- Visual components.
+- Typography.
+- Color system.
+- UI animations.
+- Image presentation.
+- Responsive styling.
+
+If a component contains business logic, preserve that logic while redesigning its presentation.
+
+==================================================
+23. FINAL QUALITY CHECK
+==================================================
+
+Verify:
+
+- Every page follows the Red & Carbon Black design system.
+- All sports categories are accessible.
+- All products have relevant unique images.
+- No unrelated image reuse.
+- All product cards work.
+- Search and filters work.
+- Sorting works.
+- Product details work.
+- Cart calculations work.
+- Wishlist works.
+- Jersey customization preview works.
+- Forms work.
+- WhatsApp links work.
+- Existing navigation works.
+- Responsive layouts work.
+- No broken images.
+- No horizontal overflow.
+- No console errors.
+- No dead buttons.
+
+==================================================
+24. FINAL DELIVERABLE
+==================================================
+
+Deliver a complete premium sports business website with:
+
+- Premium immersive homepage.
+- Complete sports category pages.
+- Men, Women, and Kids collections.
+- Comprehensive sports product catalogue.
+- Sport-specific equipment.
+- Unique product images.
+- Product detail pages.
+- Search and filtering.
+- Shopping cart.
+- Wishlist.
+- Customized jersey design studio.
+- Interactive jersey preview.
+- Bulk team order enquiries.
+- About page.
+- Contact page.
+- Existing admin demo redesign.
+- Responsive mobile layouts.
+- Premium 3D animations.
+- Optimized images.
+- Complete React source code.
+
+FINAL INSTRUCTION:
+
+First inspect the existing application.
+
+Then redesign every existing page and component using the Red & Carbon Black Premium 3D Immersive design system.
+
+Maintain every existing working feature.
+
+Do not create a static homepage-only design.
+
+Do not leave empty product categories.
+
+Do not use repeated generic product images.
+
+The final result must look like a premium international sports retail brand while remaining a fully functional static React website.
