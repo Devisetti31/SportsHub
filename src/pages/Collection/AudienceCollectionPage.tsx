@@ -82,7 +82,7 @@ export const AudienceCollectionPage: React.FC<AudienceCollectionPageProps> = ({ 
             <p className="text-xs font-bold uppercase tracking-widest text-[#E85D75] mb-2">
               {audience} Collection · INR (₹)
             </p>
-            <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight font-display uppercase mb-3">
+            <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight font-display uppercase mb-3">
               {meta.title}
             </h1>
             <p className="text-sm sm:text-base text-[#E5E5E5]/85 leading-relaxed">{meta.subtitle}</p>

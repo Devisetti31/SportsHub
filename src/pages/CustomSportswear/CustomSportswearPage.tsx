@@ -230,7 +230,7 @@ export const CustomSportswearPage: React.FC = () => {
           <p className="text-xs font-bold uppercase tracking-widest text-[#E85D75] mb-2">
             Bespoke Team Uniform Studio
           </p>
-          <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight font-display uppercase mb-3">
+          <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight font-display uppercase mb-3">
             Create Your Team Identity
           </h1>
           <p className="text-sm sm:text-base text-[#E5E5E5]/85 max-w-2xl leading-relaxed">
@@ -245,7 +245,7 @@ export const CustomSportswearPage: React.FC = () => {
           {/* Left Panel: Customization Controls & Form */}
           <form
             onSubmit={handleSubmit}
-            className="lg:col-span-7 bg-[#FFFFFF] border border-[#E5E5E5] rounded-2xl p-6 sm:p-8 space-y-7 shadow-[0_12px_36px_rgba(23,23,23,0.05)]"
+            className="lg:col-span-7 min-w-0 bg-[#FFFFFF] border border-[#E5E5E5] rounded-2xl p-4 sm:p-8 space-y-7 shadow-[0_12px_36px_rgba(23,23,23,0.05)]"
           >
             <div className="flex flex-wrap items-start justify-between gap-4">
               <div>
@@ -516,7 +516,7 @@ export const CustomSportswearPage: React.FC = () => {
 
             {/* Multi-Player Roster Table */}
             <div className="pt-5 border-t border-[#E5E5E5] space-y-3">
-              <div className="flex items-center justify-between">
+              <div className="flex flex-wrap items-center justify-between gap-3">
                 <div>
                   <h2 className="text-2xl font-bold text-[#171717] font-display uppercase">
                     03. Multi-Player &amp; Size List
@@ -528,34 +528,37 @@ export const CustomSportswearPage: React.FC = () => {
                 <button
                   type="button"
                   onClick={addPlayerRow}
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold uppercase text-white bg-[#171717] rounded-lg hover:bg-[#B5122B] transition-colors whitespace-nowrap shrink-0"
+                  className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-bold uppercase text-white bg-[#171717] rounded-lg hover:bg-[#B5122B] transition-colors whitespace-nowrap shrink-0"
                 >
                   <Plus className="w-3.5 h-3.5" />
                   Add Player
                 </button>
               </div>
 
-              <div className="space-y-2">
+              <div className="space-y-2.5 sm:space-y-2">
                 {players.map((row) => (
-                  <div key={row.id} className="grid grid-cols-12 gap-2 items-center">
+                  <div
+                    key={row.id}
+                    className="grid grid-cols-2 sm:grid-cols-12 gap-2 items-center p-3 sm:p-0 bg-[#FAF9F7] sm:bg-transparent border border-[#E5E5E5] sm:border-0 rounded-xl sm:rounded-none"
+                  >
                     <input
                       type="text"
                       value={row.playerName}
                       onChange={(e) => updatePlayerRow(row.id, 'playerName', e.target.value)}
                       placeholder="Player Name"
-                      className="col-span-5 h-9 px-2.5 text-xs bg-[#F4F6F8] border border-[#E5E5E5] rounded-lg focus:outline-none focus:border-[#B5122B]"
+                      className="col-span-2 sm:col-span-5 h-10 sm:h-9 px-2.5 text-xs bg-[#FFFFFF] sm:bg-[#F4F6F8] border border-[#E5E5E5] rounded-lg focus:outline-none focus:border-[#B5122B]"
                     />
                     <input
                       type="text"
                       value={row.jerseyNumber}
                       onChange={(e) => updatePlayerRow(row.id, 'jerseyNumber', e.target.value)}
-                      placeholder="#"
-                      className="col-span-2 h-9 px-2.5 text-xs bg-[#F4F6F8] border border-[#E5E5E5] rounded-lg tabular-nums focus:outline-none focus:border-[#B5122B]"
+                      placeholder="Jersey #"
+                      className="col-span-1 sm:col-span-2 h-10 sm:h-9 px-2.5 text-xs bg-[#FFFFFF] sm:bg-[#F4F6F8] border border-[#E5E5E5] rounded-lg tabular-nums focus:outline-none focus:border-[#B5122B]"
                     />
                     <select
                       value={row.fit}
                       onChange={(e) => updatePlayerRow(row.id, 'fit', e.target.value)}
-                      className="col-span-2 h-9 px-2 text-xs bg-[#F4F6F8] border border-[#E5E5E5] rounded-lg focus:outline-none focus:border-[#B5122B]"
+                      className="col-span-1 sm:col-span-2 h-10 sm:h-9 px-2 text-xs bg-[#FFFFFF] sm:bg-[#F4F6F8] border border-[#E5E5E5] rounded-lg focus:outline-none focus:border-[#B5122B]"
                     >
                       <option value="Men">Men</option>
                       <option value="Women">Women</option>
@@ -564,7 +567,7 @@ export const CustomSportswearPage: React.FC = () => {
                     <select
                       value={row.size}
                       onChange={(e) => updatePlayerRow(row.id, 'size', e.target.value)}
-                      className="col-span-2 h-9 px-2 text-xs bg-[#F4F6F8] border border-[#E5E5E5] rounded-lg focus:outline-none focus:border-[#B5122B]"
+                      className="col-span-1 sm:col-span-2 h-10 sm:h-9 px-2 text-xs bg-[#FFFFFF] sm:bg-[#F4F6F8] border border-[#E5E5E5] rounded-lg focus:outline-none focus:border-[#B5122B]"
                     >
                       {['YXS', 'YS', 'YM', 'YL', 'XS', 'S', 'M', 'L', 'XL', 'XXL', '3XL'].map(
                         (s) => (
@@ -578,7 +581,7 @@ export const CustomSportswearPage: React.FC = () => {
                       type="button"
                       onClick={() => removePlayerRow(row.id)}
                       aria-label="Remove player"
-                      className="col-span-1 h-9 flex items-center justify-center text-[#777777] hover:text-[#B5122B]"
+                      className="col-span-1 sm:col-span-1 h-10 sm:h-9 flex items-center justify-center rounded-lg border border-[#E5E5E5] sm:border-0 bg-white sm:bg-transparent text-[#777777] hover:text-[#B5122B]"
                     >
                       <Trash2 className="w-4 h-4" />
                     </button>
@@ -680,7 +683,7 @@ export const CustomSportswearPage: React.FC = () => {
             <div className="flex flex-wrap items-center gap-3 pt-2">
               <button
                 type="submit"
-                className="px-6 py-3 text-sm font-bold uppercase tracking-wider text-white bg-[#B5122B] rounded-lg hover:bg-[#800D22] shadow-[0_10px_24px_rgba(181,18,43,0.22)] transition-colors whitespace-nowrap"
+                className="w-full sm:w-auto justify-center px-6 py-3 text-sm font-bold uppercase tracking-wider text-white bg-[#B5122B] rounded-lg hover:bg-[#800D22] shadow-[0_10px_24px_rgba(181,18,43,0.22)] transition-colors whitespace-nowrap"
               >
                 Request Quotation
               </button>
@@ -689,7 +692,7 @@ export const CustomSportswearPage: React.FC = () => {
                 href={buildWhatsAppUrl(summaryMessage)}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-3 text-sm font-bold uppercase tracking-wider text-white bg-[#218653] rounded-lg hover:opacity-90 transition-opacity whitespace-nowrap"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-bold uppercase tracking-wider text-white bg-[#218653] rounded-lg hover:opacity-90 transition-opacity whitespace-nowrap"
               >
                 <MessageSquare className="w-4 h-4" />
                 Send via WhatsApp
@@ -697,7 +700,7 @@ export const CustomSportswearPage: React.FC = () => {
 
               <a
                 href={buildMailtoUrl(`Custom Sportswear Quote: ${teamName}`, summaryMessage)}
-                className="inline-flex items-center gap-2 px-5 py-3 text-sm font-bold uppercase tracking-wider text-[#171717] bg-[#F4F6F8] border border-[#E5E5E5] rounded-lg hover:border-[#B5122B] hover:text-[#B5122B] transition-colors whitespace-nowrap"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-bold uppercase tracking-wider text-[#171717] bg-[#F4F6F8] border border-[#E5E5E5] rounded-lg hover:border-[#B5122B] hover:text-[#B5122B] transition-colors whitespace-nowrap"
               >
                 <Mail className="w-4 h-4" />
                 Email Quote
@@ -718,7 +721,7 @@ export const CustomSportswearPage: React.FC = () => {
           </form>
 
           {/* Right Panel: Sticky Live 3D Jersey Preview */}
-          <div className="lg:col-span-5 lg:sticky lg:top-28 space-y-5">
+          <div className="lg:col-span-5 lg:sticky lg:top-28 space-y-5 min-w-0">
             <JerseyPreview
               baseColor={baseColor}
               accentColor={accentColor}
@@ -731,7 +734,7 @@ export const CustomSportswearPage: React.FC = () => {
             />
 
             <div className="bg-[#FFFFFF] border border-[#E5E5E5] rounded-2xl p-5 space-y-2 shadow-[0_8px_24px_rgba(23,23,23,0.04)]">
-              <div className="flex items-center justify-between text-xs">
+              <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
                 <span className="font-bold uppercase tracking-wider text-[#B5122B]">
                   Live Kit Summary
                 </span>

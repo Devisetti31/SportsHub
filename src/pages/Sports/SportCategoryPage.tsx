@@ -93,7 +93,7 @@ export const SportCategoryPage: React.FC = () => {
               <p className="text-xs font-bold uppercase tracking-widest text-[#E85D75] mb-2">
                 {sport.name} Collection · INR (₹)
               </p>
-              <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight font-display uppercase text-balance mb-3">
+              <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight font-display uppercase text-balance mb-3">
                 {sport.bannerTitle}
               </h1>
               <p className="text-sm sm:text-base text-[#E5E5E5]/85 leading-relaxed">
@@ -148,7 +148,7 @@ export const SportCategoryPage: React.FC = () => {
             ))}
           </div>
 
-          <div className="flex items-center gap-3 shrink-0">
+          <div className="flex flex-wrap items-center gap-3 shrink-0">
             <span className="text-xs font-semibold text-[#777777] tabular-nums">
               {sportProducts.length} products
             </span>

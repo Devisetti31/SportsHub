@@ -100,36 +100,36 @@ export const HomePage: React.FC = () => {
                 Discover premium sportswear, professional equipment, and customized team jerseys designed for every athlete and every game.
               </p>
 
-              <div className="flex flex-wrap items-center gap-4 pt-1">
+              <div className="flex flex-wrap items-center gap-3 sm:gap-4 pt-1">
                 <Link
                   to="/products"
-                  className="inline-flex items-center gap-2 px-7 py-3.5 text-sm font-bold uppercase tracking-wider text-white bg-[#B5122B] hover:bg-[#800D22] rounded-[8px] shadow-[0_12px_30px_rgba(181,18,43,0.3)] transition-all whitespace-nowrap shrink-0"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 sm:px-7 py-3.5 text-sm font-bold uppercase tracking-wider text-white bg-[#B5122B] hover:bg-[#800D22] rounded-[8px] shadow-[0_12px_30px_rgba(181,18,43,0.3)] transition-all whitespace-nowrap shrink-0"
                 >
                   Explore Collection
                   <ArrowRight className="w-4 h-4" />
                 </Link>
                 <Link
                   to="/custom-sportswear"
-                  className="inline-flex items-center gap-2 px-7 py-3.5 text-sm font-bold uppercase tracking-wider text-white bg-[#292929] border border-[#414141] hover:border-[#B5122B] hover:bg-[#171717] rounded-[8px] transition-all whitespace-nowrap shrink-0"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 sm:px-7 py-3.5 text-sm font-bold uppercase tracking-wider text-white bg-[#292929] border border-[#414141] hover:border-[#B5122B] hover:bg-[#171717] rounded-[8px] transition-all whitespace-nowrap shrink-0"
                 >
                   Customize Your Jersey
                 </Link>
               </div>
 
-              <div className="grid grid-cols-3 gap-6 pt-6 border-t border-[#292929] max-w-md">
+              <div className="grid grid-cols-3 gap-3 sm:gap-6 pt-6 border-t border-[#292929] max-w-md">
                 <div>
-                  <p className="font-promo text-3xl text-white tracking-wide">28</p>
-                  <p className="text-xs text-neutral-400">Sports Covered</p>
+                  <p className="font-promo text-2xl sm:text-3xl text-white tracking-wide">28</p>
+                  <p className="text-[11px] sm:text-xs text-neutral-400">Sports Covered</p>
                 </div>
                 <div>
-                  <p className="font-promo text-3xl text-[#E85D75] tracking-wide tabular-nums">
+                  <p className="font-promo text-2xl sm:text-3xl text-[#E85D75] tracking-wide tabular-nums">
                     {products.length}
                   </p>
-                  <p className="text-xs text-neutral-400">Catalog Products</p>
+                  <p className="text-[11px] sm:text-xs text-neutral-400">Catalog Products</p>
                 </div>
                 <div>
-                  <p className="font-promo text-3xl text-white tracking-wide">INR ₹</p>
-                  <p className="text-xs text-neutral-400">Transparent Pricing</p>
+                  <p className="font-promo text-2xl sm:text-3xl text-white tracking-wide">INR ₹</p>
+                  <p className="text-[11px] sm:text-xs text-neutral-400">Transparent Pricing</p>
                 </div>
               </div>
             </div>
@@ -150,18 +150,18 @@ export const HomePage: React.FC = () => {
                     className="w-full h-full object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#171717]/80 via-transparent to-transparent" />
-                  <div className="absolute bottom-4 left-5 right-5 flex items-end justify-between gap-4">
-                    <div>
-                      <p className="text-[11px] font-bold uppercase tracking-widest text-[#E85D75]">
+                  <div className="absolute bottom-3 left-3 right-3 sm:bottom-4 sm:left-5 sm:right-5 flex flex-col items-start sm:flex-row sm:items-end justify-between gap-2.5 sm:gap-4">
+                    <div className="min-w-0">
+                      <p className="text-[10px] sm:text-[11px] font-bold uppercase tracking-widest text-[#E85D75]">
                         Matchday Ready
                       </p>
-                      <p className="text-lg font-bold text-white font-display uppercase">
+                      <p className="text-base sm:text-lg font-bold text-white font-display uppercase leading-tight">
                         Men, Women &amp; Kids Performance Kits
                       </p>
                     </div>
                     <Link
                       to="/sports"
-                      className="px-4 py-2 text-xs font-bold uppercase bg-[#B5122B] hover:bg-[#800D22] text-white rounded-[8px] whitespace-nowrap shrink-0"
+                      className="px-3.5 sm:px-4 py-1.5 sm:py-2 text-xs font-bold uppercase bg-[#B5122B] hover:bg-[#800D22] text-white rounded-[8px] whitespace-nowrap shrink-0"
                     >
                       All 28 Sports
                     </Link>
@@ -169,16 +169,18 @@ export const HomePage: React.FC = () => {
                 </div>
               </Tilt3DCard>
 
-              <div className="grid grid-cols-3 gap-3 preserve-3d">
+              <div className="flex overflow-x-auto snap-x snap-mandatory gap-2.5 pb-1 sm:pb-0 sm:overflow-visible sm:grid sm:grid-cols-3 sm:gap-3 preserve-3d">
                 {floatingHeroProducts.map((item, idx) => (
                   <Tilt3DCard
                     key={item.id}
                     intensity={10}
-                    className={idx === 1 ? 'animate-float-slow' : ''}
+                    className={`w-[155px] shrink-0 snap-start sm:w-auto sm:shrink ${
+                      idx === 1 ? 'animate-float-slow' : ''
+                    }`}
                   >
                     <Link
                       to={`/products/${item.id}`}
-                      className="group block p-3 rounded-[14px] bg-[#292929]/95 border border-[#414141] hover:border-[#B5122B] shadow-[0_14px_35px_rgba(0,0,0,0.3)] transition-all"
+                      className="group block p-2.5 sm:p-3 rounded-[14px] bg-[#292929]/95 border border-[#414141] hover:border-[#B5122B] shadow-[0_14px_35px_rgba(0,0,0,0.3)] transition-all"
                     >
                       <div className="aspect-[4/3] rounded-[8px] bg-[#F4F6F8] overflow-hidden mb-2">
                         <ProductImage
@@ -221,7 +223,7 @@ export const HomePage: React.FC = () => {
               </h2>
             </div>
 
-            <div className="flex items-center gap-3">
+            <div className="flex flex-wrap items-center gap-2.5 sm:gap-3">
               <button
                 type="button"
                 onClick={() => setShowAllSportsGrid((v) => !v)}
@@ -334,7 +336,7 @@ export const HomePage: React.FC = () => {
                   role="tab"
                   aria-selected={activeTab === tab.id}
                   onClick={() => setActiveTab(tab.id as CollectionTab)}
-                  className={`px-3.5 py-2 text-xs font-bold uppercase tracking-wider rounded-[8px] transition-colors whitespace-nowrap shrink-0 ${
+                  className={`px-2.5 sm:px-3.5 py-1.5 sm:py-2 text-[11px] sm:text-xs font-bold uppercase tracking-wider rounded-[8px] transition-colors whitespace-nowrap shrink-0 ${
                     activeTab === tab.id
                       ? 'bg-[#B5122B] text-white'
                       : 'text-[#414141] hover:text-[#171717]'
@@ -374,7 +376,7 @@ export const HomePage: React.FC = () => {
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#FCE8EC]">
               Bespoke Sublimation Studio
             </p>
-            <h2 className="text-4xl sm:text-5xl font-extrabold font-display uppercase leading-[0.98] text-balance">
+            <h2 className="text-3xl sm:text-5xl font-extrabold font-display uppercase leading-[0.98] text-balance">
               YOUR TEAM. YOUR COLORS. YOUR IDENTITY.
             </h2>
             <p className="text-base text-white/90 leading-relaxed max-w-xl">
@@ -522,7 +524,7 @@ export const HomePage: React.FC = () => {
             </Link>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5">
             {EQUIPMENT_SHOWCASE.map((eq) => {
               const target = eq.sportSlug
                 ? `/sports/${eq.sportSlug}`
@@ -542,8 +544,8 @@ export const HomePage: React.FC = () => {
                       className="product-image"
                     />
                   </div>
-                  <div className="p-4 flex items-center justify-between gap-2">
-                    <h3 className="text-sm font-bold text-[#171717] group-hover:text-[#B5122B] transition-colors">
+                  <div className="p-3 sm:p-4 flex items-center justify-between gap-2">
+                    <h3 className="text-xs sm:text-sm font-bold text-[#171717] group-hover:text-[#B5122B] transition-colors min-w-0">
                       {eq.title}
                     </h3>
                     <ArrowRight className="w-4 h-4 text-[#B5122B] shrink-0 group-hover:translate-x-1 transition-transform" />
@@ -632,7 +634,7 @@ export const HomePage: React.FC = () => {
             <p className="text-xs font-bold uppercase tracking-widest text-[#E85D75]">
               Schools, Colleges, Academies &amp; Corporate Leagues
             </p>
-            <h2 className="text-4xl sm:text-5xl font-extrabold font-display uppercase leading-[1.0]">
+            <h2 className="text-3xl sm:text-5xl font-extrabold font-display uppercase leading-[1.0]">
               BUILT FOR TEAMS. MADE FOR CHAMPIONS.
             </h2>
             <p className="text-sm sm:text-base text-neutral-300 leading-relaxed">

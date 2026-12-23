@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { ArrowRight, Minus, Plus, ShoppingBag, Trash2, X } from 'lucide-react';
 import { ProductImage } from '@/src/components/common/ProductImage';
@@ -18,6 +18,15 @@ export const CartDrawer: React.FC = () => {
     discountAmount,
     cartTotal,
   } = useStore();
+
+  useEffect(() => {
+    if (!isCartDrawerOpen) return;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.body.style.overflow = prev;
+    };
+  }, [isCartDrawerOpen]);
 
   if (!isCartDrawerOpen) return null;
 
@@ -39,8 +48,8 @@ export const CartDrawer: React.FC = () => {
         className="fixed inset-0 bg-[#171717]/60 backdrop-blur-[2px]"
         onClick={closeCartDrawer}
       />
-      <div className="relative z-10 w-full max-w-md bg-[#FFFFFF] h-full flex flex-col shadow-2xl border-l border-[#E5E5E5]">
-        <div className="flex items-center justify-between px-6 py-4 bg-[#171717] text-white border-b border-[#292929]">
+      <div className="relative z-10 w-full max-w-md bg-[#FFFFFF] h-[100dvh] flex flex-col shadow-2xl border-l border-[#E5E5E5]">
+        <div className="flex items-center justify-between px-4 sm:px-6 py-4 bg-[#171717] text-white border-b border-[#292929]">
           <div className="flex items-center gap-2">
             <ShoppingBag className="w-5 h-5 text-[#E85D75]" />
             <h2 className="text-xl font-bold tracking-tight font-display uppercase">
@@ -57,7 +66,7 @@ export const CartDrawer: React.FC = () => {
           </button>
         </div>
 
-        <div className="px-6 py-2.5 bg-[#FAF9F7] border-b border-[#E5E5E5] text-xs text-[#414141]">
+        <div className="px-4 sm:px-6 py-2.5 bg-[#FAF9F7] border-b border-[#E5E5E5] text-xs text-[#414141]">
           {cart.length > 0 && remainingForFreeShipping > 0 ? (
             <span>
               Add <strong className="text-[#B5122B]">{formatINR(remainingForFreeShipping)}</strong> more for Free India Shipping
@@ -71,7 +80,7 @@ export const CartDrawer: React.FC = () => {
           )}
         </div>
 
-        <div className="flex-1 overflow-y-auto px-6 py-4 space-y-4">
+        <div className="flex-1 overflow-y-auto px-4 sm:px-6 py-4 space-y-4">
           {cart.length === 0 ? (
             <div className="flex flex-col items-center justify-center text-center py-16">
               <ShoppingBag className="w-10 h-10 text-[#E5E5E5] mb-3" />
@@ -163,7 +172,7 @@ export const CartDrawer: React.FC = () => {
         </div>
 
         {cart.length > 0 && (
-          <div className="p-6 border-t border-[#E5E5E5] bg-[#FAF9F7] space-y-3">
+          <div className="p-4 sm:p-6 border-t border-[#E5E5E5] bg-[#FAF9F7] space-y-3">
             <div className="flex items-center justify-between text-sm text-[#414141]">
               <span>Subtotal</span>
               <span className="font-bold text-[#171717] tabular-nums">
@@ -188,14 +197,14 @@ export const CartDrawer: React.FC = () => {
               <Link
                 to="/cart"
                 onClick={closeCartDrawer}
-                className="px-4 py-2.5 text-center text-xs font-bold uppercase tracking-wider text-[#171717] bg-[#FFFFFF] border border-[#E5E5E5] rounded-lg hover:border-[#171717] transition-colors whitespace-nowrap"
+                className="px-3 sm:px-4 py-2.5 text-center text-xs font-bold uppercase tracking-wider text-[#171717] bg-[#FFFFFF] border border-[#E5E5E5] rounded-lg hover:border-[#171717] transition-colors whitespace-nowrap"
               >
                 View Bag
               </Link>
               <button
                 type="button"
                 onClick={handleContinue}
-                className="px-4 py-2.5 inline-flex items-center justify-center gap-1.5 text-center text-xs font-bold uppercase tracking-wider text-white bg-[#B5122B] rounded-lg hover:bg-[#800D22] transition-colors whitespace-nowrap cursor-pointer"
+                className="px-3 sm:px-4 py-2.5 inline-flex items-center justify-center gap-1.5 text-center text-xs font-bold uppercase tracking-wider text-white bg-[#B5122B] rounded-lg hover:bg-[#800D22] transition-colors whitespace-nowrap cursor-pointer"
               >
                 Continue
                 <ArrowRight className="w-3.5 h-3.5" />

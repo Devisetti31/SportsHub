@@ -59,8 +59,8 @@ export const ContactPage: React.FC = () => {
       <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Left: Business Info & Map */}
-          <div className="lg:col-span-5 lg:sticky lg:top-28 space-y-6">
-            <div className="bg-[#FFFFFF] border border-[#E5E5E5] rounded-2xl p-6 space-y-5 shadow-[0_8px_28px_rgba(23,23,23,0.05)]">
+          <div className="lg:col-span-5 lg:sticky lg:top-28 space-y-6 min-w-0">
+            <div className="bg-[#FFFFFF] border border-[#E5E5E5] rounded-2xl p-4 sm:p-6 space-y-5 shadow-[0_8px_28px_rgba(23,23,23,0.05)]">
               <h2 className="text-xl font-bold text-[#171717] font-display uppercase">
                 Storefront Details (Configurable)
               </h2>
@@ -104,11 +104,11 @@ export const ContactPage: React.FC = () => {
                   className="group flex items-start gap-3 p-2.5 -mx-2.5 rounded-xl hover:bg-[#FAF9F7] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B5122B]"
                 >
                   <Mail className="w-5 h-5 text-[#B5122B] shrink-0 mt-0.5" />
-                  <div className="flex-1">
+                  <div className="flex-1 min-w-0">
                     <p className="font-bold text-[#171717] group-hover:text-[#B5122B] transition-colors">
                       Email
                     </p>
-                    <p className="text-[#414141]">{BRAND_CONFIG.email}</p>
+                    <p className="text-[#414141] break-all">{BRAND_CONFIG.email}</p>
                   </div>
                 </a>
 
@@ -175,7 +175,7 @@ export const ContactPage: React.FC = () => {
           {/* Right: Contact Form */}
           <form
             onSubmit={handleSubmit}
-            className="lg:col-span-7 bg-[#FFFFFF] border border-[#E5E5E5] rounded-2xl p-6 sm:p-8 space-y-5 shadow-[0_12px_36px_rgba(23,23,23,0.05)]"
+            className="lg:col-span-7 min-w-0 bg-[#FFFFFF] border border-[#E5E5E5] rounded-2xl p-4 sm:p-8 space-y-5 shadow-[0_12px_36px_rgba(23,23,23,0.05)]"
           >
             <div>
               <h2 className="text-2xl font-bold text-[#171717] font-display uppercase">

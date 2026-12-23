@@ -44,7 +44,7 @@ export const Footer: React.FC = () => {
                 className="flex items-start gap-2 rounded-md py-1 -mx-1.5 px-1.5 hover:text-white hover:bg-white/5 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D7263D]"
               >
                 <MapPin className="w-4 h-4 text-[#D7263D] shrink-0 mt-0.5" />
-                <span>
+                <span className="min-w-0 break-words">
                   {BRAND_CONFIG.addressLine1}, {BRAND_CONFIG.addressLine2}
                 </span>
               </a>
@@ -54,7 +54,7 @@ export const Footer: React.FC = () => {
                 className="flex items-center gap-2 rounded-md py-1 -mx-1.5 px-1.5 hover:text-white hover:bg-white/5 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D7263D]"
               >
                 <Phone className="w-4 h-4 text-[#D7263D] shrink-0" />
-                <span>{BRAND_CONFIG.phone}</span>
+                <span className="min-w-0">{BRAND_CONFIG.phone}</span>
               </a>
               <a
                 href={buildMailtoUrl()}
@@ -62,7 +62,7 @@ export const Footer: React.FC = () => {
                 className="flex items-center gap-2 rounded-md py-1 -mx-1.5 px-1.5 hover:text-white hover:bg-white/5 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D7263D]"
               >
                 <Mail className="w-4 h-4 text-[#D7263D] shrink-0" />
-                <span>{BRAND_CONFIG.email}</span>
+                <span className="min-w-0 break-all">{BRAND_CONFIG.email}</span>
               </a>
             </div>
           </div>

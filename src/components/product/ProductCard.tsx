@@ -113,9 +113,9 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
           )}
         </div>
 
-        <div className="mt-auto pt-3 border-t border-[#E5E5E5] flex items-center justify-between gap-3">
-          <div className="flex items-baseline gap-2 tabular-nums">
-            <span className="text-[16px] font-bold text-[#171717]">
+        <div className="mt-auto pt-3 border-t border-[#E5E5E5] flex items-center justify-between gap-2">
+          <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5 tabular-nums min-w-0">
+            <span className="text-[15px] sm:text-[16px] font-bold text-[#171717]">
               {formatINR(activePrice)}
             </span>
             {hasDiscount && (
@@ -134,7 +134,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
             type="button"
             disabled={!product.inStock}
             onClick={() => addToCart(product)}
-            className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-bold uppercase tracking-wider text-white bg-[#B5122B] rounded-[8px] hover:bg-[#800D22] disabled:bg-neutral-300 disabled:cursor-not-allowed transition-colors whitespace-nowrap shrink-0"
+            className="inline-flex items-center gap-1.5 px-3 sm:px-4 py-2 text-xs font-bold uppercase tracking-wider text-white bg-[#B5122B] rounded-[8px] hover:bg-[#800D22] disabled:bg-neutral-300 disabled:cursor-not-allowed transition-colors whitespace-nowrap shrink-0"
           >
             <ShoppingBag className="w-3.5 h-3.5" />
             Add

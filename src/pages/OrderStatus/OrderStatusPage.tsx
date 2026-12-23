@@ -91,7 +91,7 @@ export const OrderStatusPage: React.FC = () => {
     <div className="bg-[#FAF9F7] min-h-screen py-10">
       <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         {/* Thanking Message Hero Card */}
-        <section className="relative overflow-hidden rounded-2xl bg-[#171717] text-white p-7 sm:p-10 shadow-[0_16px_40px_rgba(23,23,23,0.16)] border border-[#292929]">
+        <section className="relative overflow-hidden rounded-2xl bg-[#171717] text-white p-5 sm:p-10 shadow-[0_16px_40px_rgba(23,23,23,0.16)] border border-[#292929]">
           <div className="absolute -right-24 -top-24 w-72 h-72 rounded-full bg-[#B5122B]/25 blur-3xl pointer-events-none" />
           <div className="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
             <div className="space-y-3 max-w-2xl">
@@ -99,7 +99,7 @@ export const OrderStatusPage: React.FC = () => {
                 <CheckCircle2 className="w-4 h-4" />
                 Order Placed Successfully
               </div>
-              <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight font-display uppercase leading-tight">
+              <h1 className="text-2xl sm:text-5xl font-extrabold tracking-tight font-display uppercase leading-tight">
                 Thank You, {firstName}! Your Order Is Confirmed.
               </h1>
               <p className="text-sm sm:text-base text-[#E5E5E5]/85 leading-relaxed">
@@ -112,21 +112,21 @@ export const OrderStatusPage: React.FC = () => {
               </p>
             </div>
 
-            <div className="bg-[#FFFFFF]/5 border border-white/15 rounded-xl p-5 min-w-[260px] space-y-3 backdrop-blur-sm">
+            <div className="bg-[#FFFFFF]/5 border border-white/15 rounded-xl p-4 sm:p-5 w-full sm:w-auto sm:min-w-[260px] space-y-3 backdrop-blur-sm">
               <div>
                 <p className="text-[11px] uppercase tracking-widest text-[#E85D75] font-bold">
                   Order Number
                 </p>
-                <p className="text-2xl font-extrabold font-display tracking-wide text-white tabular-nums">
+                <p className="text-xl sm:text-2xl font-extrabold font-display tracking-wide text-white tabular-nums break-all">
                   {order.id}
                 </p>
               </div>
               <div className="pt-2 border-t border-white/10 space-y-1.5 text-xs text-[#E5E5E5]/85">
-                <div className="flex items-center justify-between gap-4">
+                <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
                   <span>Placed On</span>
                   <span className="font-semibold text-white">{placedDate}</span>
                 </div>
-                <div className="flex items-center justify-between gap-4">
+                <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
                   <span className="inline-flex items-center gap-1">
                     <Calendar className="w-3.5 h-3.5 text-[#E85D75]" />
                     Est. Delivery
@@ -218,7 +218,7 @@ export const OrderStatusPage: React.FC = () => {
 
             <div className="divide-y divide-[#E5E5E5]">
               {order.items.map((item) => (
-                <div key={item.cartKey} className="py-4 first:pt-0 last:pb-0 flex gap-4 items-center">
+                <div key={item.cartKey} className="py-4 first:pt-0 last:pb-0 flex flex-col sm:flex-row gap-3 sm:gap-4 sm:items-center">
                   <Link
                     to={`/products/${item.productId}`}
                     className="w-20 h-16 rounded-xl bg-[#F4F6F8] border border-[#E5E5E5] overflow-hidden shrink-0"
@@ -249,7 +249,7 @@ export const OrderStatusPage: React.FC = () => {
                       <span className="tabular-nums">{formatINR(item.price)}</span>
                     </p>
                   </div>
-                  <div className="text-right shrink-0">
+                  <div className="sm:text-right shrink-0">
                     <span className="text-base font-extrabold text-[#171717] tabular-nums">
                       {formatINR(item.price * item.quantity)}
                     </span>
@@ -292,7 +292,7 @@ export const OrderStatusPage: React.FC = () => {
                   <p className="text-xs font-bold uppercase tracking-wider text-[#777777] mb-1">
                     Transaction Mode
                   </p>
-                  <div className="flex items-center justify-between gap-2">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
                     <p className="font-bold text-[#171717]">{order.transactionMode}</p>
                     <span className="px-2 py-0.5 rounded-[6px] bg-[#218653]/10 text-[#218653] text-[11px] font-bold uppercase">
                       {paymentSettlementText}

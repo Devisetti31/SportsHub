@@ -87,7 +87,7 @@ export const ProductDetailsPage: React.FC = () => {
     <div className="bg-[#FAF9F7] min-h-screen py-10">
       <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Breadcrumb */}
-        <nav aria-label="Breadcrumb" className="text-xs text-[#777777] flex items-center gap-2 mb-6">
+        <nav aria-label="Breadcrumb" className="text-xs text-[#777777] flex flex-wrap items-center gap-x-2 gap-y-1 mb-6 min-w-0">
           <Link to="/" className="hover:text-[#B5122B] transition-colors">
             Home
           </Link>
@@ -137,7 +137,7 @@ export const ProductDetailsPage: React.FC = () => {
             </div>
 
             {galleryImages.length > 1 && (
-              <div className="flex items-center gap-3">
+              <div className="flex flex-wrap items-center gap-3">
                 {galleryImages.map((img, idx) => (
                   <button
                     key={img.label}
@@ -168,18 +168,18 @@ export const ProductDetailsPage: React.FC = () => {
           </div>
 
           {/* Right: Contiguous Purchase Panel */}
-          <div className="lg:col-span-5 bg-[#FFFFFF] border border-[#E5E5E5] rounded-2xl p-6 sm:p-8 space-y-6 shadow-[0_12px_36px_rgba(23,23,23,0.06)]">
+          <div className="lg:col-span-5 bg-[#FFFFFF] border border-[#E5E5E5] rounded-2xl p-4 sm:p-8 space-y-6 shadow-[0_12px_36px_rgba(23,23,23,0.06)] min-w-0">
             <div>
-              <div className="flex items-center justify-between text-xs font-bold uppercase tracking-wider text-[#B5122B] mb-2">
+              <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-bold uppercase tracking-wider text-[#B5122B] mb-2">
                 <span>
                   {product.sport} · {product.category}
                 </span>
                 <span className="font-mono text-[#777777]">{product.sku}</span>
               </div>
-              <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#171717] font-display uppercase leading-tight">
+              <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight text-[#171717] font-display uppercase leading-tight break-words">
                 {product.name}
               </h1>
-              <div className="flex items-center gap-3 text-xs text-[#777777] mt-2.5">
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-[#777777] mt-2.5">
                 <span className="inline-flex items-center gap-1 font-bold text-[#171717] tabular-nums">
                   <Star className="w-4 h-4 fill-[#E5A12A] text-[#E5A12A]" />
                   {product.rating.toFixed(1)}
@@ -193,7 +193,7 @@ export const ProductDetailsPage: React.FC = () => {
               </div>
             </div>
 
-            <div className="flex items-baseline gap-3 pb-5 border-b border-[#E5E5E5] tabular-nums">
+            <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1.5 pb-5 border-b border-[#E5E5E5] tabular-nums">
               <span className="text-3xl font-extrabold text-[#171717]">
                 {formatINR(activePrice)}
               </span>
@@ -271,8 +271,8 @@ export const ProductDetailsPage: React.FC = () => {
 
             {/* Quantity & Actions */}
             <div className="space-y-3 pt-2">
-              <div className="flex items-center gap-3">
-                <div className="inline-flex items-center border border-[#E5E5E5] rounded-lg h-11 bg-[#F4F6F8]">
+              <div className="flex flex-wrap sm:flex-nowrap items-center gap-2.5 sm:gap-3">
+                <div className="inline-flex items-center border border-[#E5E5E5] rounded-lg h-11 bg-[#F4F6F8] shrink-0">
                   <button
                     type="button"
                     onClick={() => setQuantity((q) => Math.max(1, q - 1))}
@@ -305,7 +305,7 @@ export const ProductDetailsPage: React.FC = () => {
                       openDrawer: true,
                     })
                   }
-                  className="flex-1 h-11 inline-flex items-center justify-center gap-2 px-6 text-sm font-bold uppercase tracking-wider text-white bg-[#B5122B] rounded-lg hover:bg-[#800D22] disabled:bg-neutral-300 shadow-[0_8px_20px_rgba(181,18,43,0.22)] transition-colors whitespace-nowrap"
+                  className="order-3 sm:order-2 w-full sm:w-auto sm:flex-1 h-11 inline-flex items-center justify-center gap-2 px-4 sm:px-6 text-sm font-bold uppercase tracking-wider text-white bg-[#B5122B] rounded-lg hover:bg-[#800D22] disabled:bg-neutral-300 shadow-[0_8px_20px_rgba(181,18,43,0.22)] transition-colors whitespace-nowrap"
                 >
                   <ShoppingBag className="w-4 h-4" />
                   Add to Bag
@@ -315,7 +315,7 @@ export const ProductDetailsPage: React.FC = () => {
                   type="button"
                   onClick={() => toggleWishlist(product)}
                   aria-label="Save to wishlist"
-                  className={`w-11 h-11 rounded-lg border flex items-center justify-center transition-colors shrink-0 ${
+                  className={`order-2 sm:order-3 ml-auto sm:ml-0 w-11 h-11 rounded-lg border flex items-center justify-center transition-colors shrink-0 ${
                     wished
                       ? 'bg-[#FCE8EC] text-[#B5122B] border-[#B5122B]'
                       : 'bg-[#FFFFFF] text-[#171717] border-[#E5E5E5] hover:border-[#B5122B] hover:text-[#B5122B]'
@@ -350,8 +350,8 @@ export const ProductDetailsPage: React.FC = () => {
                 </div>
                 {Object.entries(product.specs).map(([key, val]) => (
                   <div key={key} className="py-2 flex justify-between gap-4">
-                    <dt className="text-[#777777]">{key}</dt>
-                    <dd className="font-semibold text-[#171717] text-right">{val}</dd>
+                    <dt className="text-[#777777] shrink-0">{key}</dt>
+                    <dd className="font-semibold text-[#171717] text-right min-w-0 break-words">{val}</dd>
                   </div>
                 ))}
               </dl>
@@ -380,7 +380,7 @@ export const ProductDetailsPage: React.FC = () => {
                     <React.Fragment key={item.id}>
                       <Link
                         to={`/products/${item.id}`}
-                        className="flex items-center gap-3 p-3 bg-[#F4F6F8] border border-[#E5E5E5] rounded-xl hover:border-[#B5122B] transition-colors"
+                        className="flex items-center gap-3 p-3 bg-[#F4F6F8] border border-[#E5E5E5] rounded-xl hover:border-[#B5122B] transition-colors w-full sm:w-auto max-w-full min-w-0"
                       >
                         <div className="w-16 h-12 rounded-lg bg-[#FFFFFF] overflow-hidden shrink-0">
                           <ProductImage
@@ -392,8 +392,8 @@ export const ProductDetailsPage: React.FC = () => {
                             className="p-1"
                           />
                         </div>
-                        <div>
-                          <p className="text-xs font-bold text-[#171717] line-clamp-1 max-w-[180px]">
+                        <div className="min-w-0">
+                          <p className="text-xs font-bold text-[#171717] line-clamp-1 sm:max-w-[180px]">
                             {item.name}
                           </p>
                           <p className="text-xs font-bold text-[#B5122B] tabular-nums">
@@ -432,7 +432,7 @@ export const ProductDetailsPage: React.FC = () => {
         {/* Related Products from Same Sport */}
         {relatedProducts.length > 0 && (
           <section className="mt-16 pt-12 border-t border-[#E5E5E5]">
-            <div className="flex items-center justify-between mb-6">
+            <div className="flex flex-wrap items-center justify-between gap-2 mb-6">
               <h2 className="text-2xl sm:text-3xl font-bold text-[#171717] font-display uppercase">
                 More From {product.sport}
               </h2>

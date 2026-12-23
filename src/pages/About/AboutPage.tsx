@@ -20,7 +20,7 @@ export const AboutPage: React.FC = () => {
             <p className="text-xs font-bold uppercase tracking-widest text-[#E85D75]">
               About {BRAND_CONFIG.name}
             </p>
-            <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight font-display uppercase text-balance">
+            <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight font-display uppercase text-balance">
               Built For Every Athlete, Club &amp; Academy
             </h1>
             <p className="text-sm sm:text-base text-[#E5E5E5]/85 leading-relaxed">
@@ -100,7 +100,7 @@ export const AboutPage: React.FC = () => {
           ))}
         </div>
 
-        <div className="mt-12 bg-[#171717] text-white border border-[#292929] rounded-2xl p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 relative overflow-hidden">
+        <div className="mt-12 bg-[#171717] text-white border border-[#292929] rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 relative overflow-hidden">
           <div
             className="absolute inset-0 pointer-events-none"
             style={{

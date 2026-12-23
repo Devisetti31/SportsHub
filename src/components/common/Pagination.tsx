@@ -24,13 +24,13 @@ export const Pagination: React.FC<PaginationProps> = ({
   return (
     <nav
       aria-label="Catalog pagination"
-      className="flex items-center justify-center gap-1.5 pt-8 border-t border-[#E5E5E5]"
+      className="flex flex-wrap items-center justify-center gap-1.5 pt-8 border-t border-[#E5E5E5]"
     >
       <button
         type="button"
         disabled={currentPage <= 1}
         onClick={() => onPageChange(currentPage - 1)}
-        className="inline-flex items-center gap-1 px-3 py-2 text-sm font-medium text-[#171717] bg-white border border-[#E5E5E5] rounded-[8px] hover:border-[#B5122B] disabled:opacity-40 disabled:pointer-events-none transition-colors whitespace-nowrap shrink-0"
+        className="inline-flex items-center gap-1 px-2.5 sm:px-3 py-2 text-xs sm:text-sm font-medium text-[#171717] bg-white border border-[#E5E5E5] rounded-[8px] hover:border-[#B5122B] disabled:opacity-40 disabled:pointer-events-none transition-colors whitespace-nowrap shrink-0"
       >
         <ChevronLeft className="w-4 h-4" />
         Prev
@@ -46,7 +46,7 @@ export const Pagination: React.FC<PaginationProps> = ({
               type="button"
               onClick={() => onPageChange(p)}
               aria-current={p === currentPage ? 'page' : undefined}
-              className={`min-w-[40px] h-10 px-3 text-sm font-semibold rounded-[8px] tabular-nums transition-colors whitespace-nowrap shrink-0 ${
+              className={`min-w-[36px] sm:min-w-[40px] h-9 sm:h-10 px-2.5 sm:px-3 text-xs sm:text-sm font-semibold rounded-[8px] tabular-nums transition-colors whitespace-nowrap shrink-0 ${
                 p === currentPage
                   ? 'bg-[#B5122B] text-white'
                   : 'bg-white text-[#171717] border border-[#E5E5E5] hover:border-[#B5122B]'
@@ -62,7 +62,7 @@ export const Pagination: React.FC<PaginationProps> = ({
         type="button"
         disabled={currentPage >= totalPages}
         onClick={() => onPageChange(currentPage + 1)}
-        className="inline-flex items-center gap-1 px-3 py-2 text-sm font-medium text-[#171717] bg-white border border-[#E5E5E5] rounded-[8px] hover:border-[#B5122B] disabled:opacity-40 disabled:pointer-events-none transition-colors whitespace-nowrap shrink-0"
+        className="inline-flex items-center gap-1 px-2.5 sm:px-3 py-2 text-xs sm:text-sm font-medium text-[#171717] bg-white border border-[#E5E5E5] rounded-[8px] hover:border-[#B5122B] disabled:opacity-40 disabled:pointer-events-none transition-colors whitespace-nowrap shrink-0"
       >
         Next
         <ChevronRight className="w-4 h-4" />

@@ -59,7 +59,7 @@ export const CartPage: React.FC = () => {
             <p className="text-xs font-bold uppercase tracking-widest text-[#B5122B] mb-1">
               Kit Summary · INR (₹)
             </p>
-            <h1 className="text-4xl font-extrabold tracking-tight text-[#171717] font-display uppercase">
+            <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#171717] font-display uppercase">
               Shopping Bag
             </h1>
             <p className="text-xs text-[#777777] mt-1">{BRAND_CONFIG.localStorageNotice}</p>
@@ -120,8 +120,8 @@ export const CartPage: React.FC = () => {
                     </Link>
 
                     <div className="flex-1 min-w-0 space-y-3">
-                      <div className="flex items-start justify-between gap-4">
-                        <div>
+                      <div className="flex flex-wrap items-start justify-between gap-2 sm:gap-4">
+                        <div className="min-w-0 flex-1">
                           <p className="text-[11px] uppercase font-bold tracking-wider text-[#B5122B]">
                             {item.sport} · {item.sku}
                           </p>
@@ -206,7 +206,7 @@ export const CartPage: React.FC = () => {
               })}
             </div>
 
-            <aside className="lg:col-span-4 lg:sticky lg:top-28 bg-[#FFFFFF] border border-[#E5E5E5] rounded-2xl p-6 space-y-5 shadow-[0_12px_32px_rgba(23,23,23,0.06)]">
+            <aside className="lg:col-span-4 lg:sticky lg:top-28 bg-[#FFFFFF] border border-[#E5E5E5] rounded-2xl p-4 sm:p-6 space-y-5 shadow-[0_12px_32px_rgba(23,23,23,0.06)]">
               <h2 className="text-2xl font-bold text-[#171717] font-display uppercase">
                 Order Summary
               </h2>

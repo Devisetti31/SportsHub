@@ -51,6 +51,15 @@ export const ProductsPage: React.FC = () => {
     setPage(1);
   }, [searchParams]);
 
+  useEffect(() => {
+    if (!mobileFiltersOpen) return;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.body.style.overflow = prev;
+    };
+  }, [mobileFiltersOpen]);
+
   const availableSizes = useMemo(() => {
     const set = new Set<string>();
     products.forEach((p) => p.sizes.forEach((s) => set.add(s)));
@@ -156,7 +165,7 @@ export const ProductsPage: React.FC = () => {
               <p className="text-xs font-bold uppercase tracking-widest text-[#E85D75] mb-1">
                 Complete Storefront Inventory · INR (₹)
               </p>
-              <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight font-display uppercase">
+              <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight font-display uppercase">
                 {activeSportName
                   ? `${activeSportName} Gear & Apparel`
                   : filters.category
@@ -168,8 +177,8 @@ export const ProductsPage: React.FC = () => {
               </p>
             </div>
 
-            <div className="flex flex-wrap items-center gap-3">
-              <div className="relative flex-1 sm:flex-initial sm:w-72">
+            <div className="flex flex-wrap items-center gap-3 w-full lg:w-auto">
+              <div className="relative w-full sm:w-72 min-w-0">
                 <Search className="w-4 h-4 text-[#E5E5E5]/60 absolute left-3 top-1/2 -translate-y-1/2" />
                 <input
                   type="search"
@@ -190,7 +199,7 @@ export const ProductsPage: React.FC = () => {
                   setPage(1);
                 }}
                 aria-label="Sort products"
-                className="h-10 px-3 text-sm bg-[#292929] border border-white/15 rounded-lg text-white focus:outline-none focus:border-[#B5122B]"
+                className="flex-1 sm:flex-initial min-w-0 h-10 px-3 text-sm bg-[#292929] border border-white/15 rounded-lg text-white focus:outline-none focus:border-[#B5122B]"
               >
                 <option value="popular">Sort: Popularity</option>
                 <option value="price-asc">Price: Low to High (₹)</option>
@@ -228,8 +237,8 @@ export const ProductsPage: React.FC = () => {
             />
           </div>
 
-          <div className="lg:col-span-9">
-            <div className="flex items-center justify-between text-xs text-[#777777] mb-5 tabular-nums bg-[#FFFFFF] border border-[#E5E5E5] rounded-xl px-4 py-3 shadow-[0_2px_10px_rgba(23,23,23,0.03)]">
+          <div className="lg:col-span-9 min-w-0">
+            <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#777777] mb-5 tabular-nums bg-[#FFFFFF] border border-[#E5E5E5] rounded-xl px-4 py-3 shadow-[0_2px_10px_rgba(23,23,23,0.03)]">
               <span className="font-medium">
                 Showing <strong className="text-[#171717]">{paginated.length}</strong> of{' '}
                 <strong className="text-[#171717]">{filteredProducts.length}</strong> matching products
@@ -280,13 +289,14 @@ export const ProductsPage: React.FC = () => {
             className="fixed inset-0 bg-[#171717]/60 backdrop-blur-sm"
             onClick={() => setMobileFiltersOpen(false)}
           />
-          <div className="relative z-10 w-80 max-w-full bg-[#F4F6F8] h-full overflow-y-auto p-4">
+          <div className="relative z-10 w-[min(22rem,92vw)] bg-[#F4F6F8] h-[100dvh] overflow-y-auto p-4">
             <div className="flex items-center justify-between mb-3">
               <span className="text-sm font-bold uppercase text-[#171717]">Filters</span>
               <button
                 type="button"
+                aria-label="Close filters"
                 onClick={() => setMobileFiltersOpen(false)}
-                className="p-2 text-[#171717] hover:text-[#B5122B]"
+                className="w-10 h-10 flex items-center justify-center rounded-lg text-[#171717] hover:text-[#B5122B]"
               >
                 <X className="w-5 h-5" />
               </button>

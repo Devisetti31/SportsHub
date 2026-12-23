@@ -17,6 +17,15 @@ export const QuickViewModal: React.FC = () => {
     }
   }, [quickViewProduct]);
 
+  useEffect(() => {
+    if (!quickViewProduct) return;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.body.style.overflow = prev;
+    };
+  }, [quickViewProduct]);
+
   if (!quickViewProduct) return null;
 
   const activeColor = quickViewProduct.colors[colorIdx] || quickViewProduct.colors[0];
@@ -39,7 +48,7 @@ export const QuickViewModal: React.FC = () => {
         className="fixed inset-0 bg-[#171717]/75 backdrop-blur-xs"
         onClick={closeQuickView}
       />
-      <div className="relative z-10 w-full max-w-3xl bg-[#FFFFFF] rounded-[22px] border border-[#E5E5E5] shadow-[0_24px_55px_rgba(23,23,23,0.22)] overflow-hidden grid grid-cols-1 md:grid-cols-2 animate-fade-up">
+      <div className="relative z-10 w-full max-w-[min(48rem,calc(100vw-2rem))] max-h-[calc(100dvh-2rem)] overflow-y-auto bg-[#FFFFFF] rounded-[22px] border border-[#E5E5E5] shadow-[0_24px_55px_rgba(23,23,23,0.22)] grid grid-cols-1 md:grid-cols-2 animate-fade-up">
         <button
           type="button"
           onClick={closeQuickView}
@@ -64,7 +73,7 @@ export const QuickViewModal: React.FC = () => {
           />
         </div>
 
-        <div className="p-6 sm:p-7 flex flex-col justify-between space-y-4">
+        <div className="p-4 sm:p-7 flex flex-col justify-between space-y-4">
           <div className="space-y-3">
             <div className="text-xs font-semibold uppercase tracking-wider text-[#777777]">
               {quickViewProduct.sport} · {quickViewProduct.category} ·{' '}

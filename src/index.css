@@ -52,7 +52,7 @@
   --text-2xl: 1.5rem;
   --text-3xl: 2rem;
   --text-4xl: 2.75rem;
-  --text-hero: clamp(3rem, 7vw, 6.5rem);
+  --text-hero: clamp(2.25rem, 7vw, 6.5rem);
 
   /* Layout */
   --container-width: 1440px;
@@ -100,6 +100,11 @@
     background-color: var(--color-white);
     color: var(--color-text);
     overflow-x: clip;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
   }
 
   h1, h2, .font-display {

@@ -45,7 +45,7 @@ export const AllSportsPage: React.FC = () => {
             <p className="text-xs font-bold uppercase tracking-widest text-[#E85D75] mb-1">
               Complete Multi-Sport Directory
             </p>
-            <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight font-display uppercase">
+            <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight font-display uppercase">
               All 28 Sports Categories
             </h1>
             <p className="text-sm sm:text-base text-[#E5E5E5]/80 mt-2 max-w-2xl">
@@ -53,15 +53,15 @@ export const AllSportsPage: React.FC = () => {
             </p>
           </div>
 
-          <div className="flex flex-wrap items-center gap-3">
-            <div className="relative">
+          <div className="flex flex-wrap items-center gap-3 w-full lg:w-auto">
+            <div className="relative w-full sm:w-auto">
               <Search className="w-4 h-4 text-[#E5E5E5]/60 absolute left-3 top-1/2 -translate-y-1/2" />
               <input
                 type="search"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Filter 28 sports..."
-                className="h-10 pl-9 pr-3 text-sm bg-[#292929] border border-white/15 rounded-lg text-white placeholder-white/50 focus:outline-none focus:border-[#B5122B]"
+                className="w-full sm:w-56 h-10 pl-9 pr-3 text-sm bg-[#292929] border border-white/15 rounded-lg text-white placeholder-white/50 focus:outline-none focus:border-[#B5122B]"
               />
             </div>
             <div className="flex items-center p-1 bg-[#292929] border border-white/15 rounded-lg">

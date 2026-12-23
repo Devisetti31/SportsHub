@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Link, NavLink, useNavigate } from 'react-router-dom';
+import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
 import {
   ArrowRight,
   ChevronDown,
@@ -30,6 +30,13 @@ export const Navbar: React.FC = () => {
   const [searchQuery, setSearchQuery] = useState('');
   const [tickerIdx, setTickerIdx] = useState(0);
   const navigate = useNavigate();
+  const location = useLocation();
+
+  useEffect(() => {
+    setMobileMenuOpen(false);
+    setMegaMenuOpen(false);
+    setSearchOpen(false);
+  }, [location.pathname, location.search]);
 
   useEffect(() => {
     const id = window.setInterval(() => {
@@ -78,7 +85,7 @@ export const Navbar: React.FC = () => {
   return (
     <div className="sticky top-0 z-40">
       {/* Slim Crimson Announcement Strip */}
-      <div className="bg-[#B5122B] text-white text-[11px] font-semibold tracking-wider uppercase h-8 px-4 flex items-center justify-center overflow-hidden">
+      <div className="bg-[#B5122B] text-white text-[10px] sm:text-[11px] font-semibold tracking-wider uppercase h-8 px-2.5 sm:px-4 flex items-center justify-center overflow-hidden">
         <span key={tickerIdx} className="truncate animate-fade-up text-center">
           {ANNOUNCEMENTS[tickerIdx]}
         </span>
@@ -86,18 +93,19 @@ export const Navbar: React.FC = () => {
 
       {/* White Sticky Header */}
       <header className="bg-[#FFFFFF] text-[#171717] border-b border-[#E5E5E5] shadow-[0_8px_24px_rgba(23,23,23,0.07)]">
-        <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+        <div className="max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2 sm:gap-4">
           {/* Left: Brand Logo & Wordmark */}
           <Link
             to="/"
             onClick={() => {
               setMegaMenuOpen(false);
               setSearchOpen(false);
+              setMobileMenuOpen(false);
             }}
-            className="flex items-center gap-2.5 text-xl font-bold tracking-wider text-[#171717] font-display uppercase whitespace-nowrap shrink-0"
+            className="flex items-center gap-2 sm:gap-2.5 text-base sm:text-xl font-bold tracking-wider text-[#171717] font-display uppercase whitespace-nowrap shrink-0"
           >
-            <span className="inline-flex w-8 h-8 rounded-[8px] bg-[#B5122B] items-center justify-center shrink-0">
-              <span className="w-2.5 h-4 bg-white -skew-x-12 inline-block" />
+            <span className="inline-flex w-7 h-7 sm:w-8 sm:h-8 rounded-[8px] bg-[#B5122B] items-center justify-center shrink-0">
+              <span className="w-2 h-3.5 sm:w-2.5 sm:h-4 bg-white -skew-x-12 inline-block" />
             </span>
             <span>{BRAND_CONFIG.name}</span>
           </Link>
@@ -134,7 +142,7 @@ export const Navbar: React.FC = () => {
 
                     {/* Sports Mega Menu Dropdown */}
                     {megaMenuOpen && (
-                      <div className="absolute left-1/2 -translate-x-1/2 top-full pt-3 w-[780px] z-50">
+                      <div className="absolute left-1/2 -translate-x-1/2 top-full pt-3 w-[780px] max-w-[calc(100vw-2rem)] z-50">
                         <div className="bg-[#FFFFFF] border border-[#E5E5E5] rounded-[14px] shadow-[0_24px_55px_rgba(23,23,23,0.16)] p-6">
                           <div className="flex items-center justify-between pb-3 mb-4 border-b border-[#E5E5E5]">
                             <span className="text-xs font-bold tracking-widest text-[#B5122B]">
@@ -186,12 +194,15 @@ export const Navbar: React.FC = () => {
           </nav>
 
           {/* Right: Search, Wishlist, Cart */}
-          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <div className="flex items-center gap-1 sm:gap-2 shrink-0">
             <button
               type="button"
-              onClick={() => setSearchOpen((v) => !v)}
+              onClick={() => {
+                setSearchOpen((v) => !v);
+                setMobileMenuOpen(false);
+              }}
               aria-label="Toggle product search"
-              className={`w-10 h-10 rounded-[8px] flex items-center justify-center transition-colors ${
+              className={`w-9 h-9 sm:w-10 sm:h-10 rounded-[8px] flex items-center justify-center transition-colors ${
                 searchOpen
                   ? 'bg-[#FCE8EC] text-[#B5122B]'
                   : 'text-[#171717] hover:bg-[#F4F6F8] hover:text-[#B5122B]'
@@ -203,11 +214,11 @@ export const Navbar: React.FC = () => {
             <Link
               to="/wishlist"
               aria-label={`Wishlist (${wishlistIds.length})`}
-              className="relative w-10 h-10 rounded-[8px] flex items-center justify-center text-[#171717] hover:bg-[#F4F6F8] hover:text-[#B5122B] transition-colors"
+              className="relative w-9 h-9 sm:w-10 sm:h-10 rounded-[8px] flex items-center justify-center text-[#171717] hover:bg-[#F4F6F8] hover:text-[#B5122B] transition-colors"
             >
               <Heart className="w-4 h-4" />
               {wishlistIds.length > 0 && (
-                <span className="absolute top-1.5 right-1.5 min-w-[16px] h-4 px-1 rounded-full bg-[#B5122B] text-white text-[10px] font-bold flex items-center justify-center tabular-nums">
+                <span className="absolute top-1 right-1 sm:top-1.5 sm:right-1.5 min-w-[16px] h-4 px-1 rounded-full bg-[#B5122B] text-white text-[10px] font-bold flex items-center justify-center tabular-nums">
                   {wishlistIds.length}
                 </span>
               )}
@@ -217,7 +228,7 @@ export const Navbar: React.FC = () => {
               type="button"
               onClick={openCartDrawer}
               aria-label={`Shopping bag (${cartItemCount})`}
-              className="relative inline-flex items-center gap-1.5 h-10 px-3.5 rounded-[8px] bg-[#B5122B] text-white text-xs font-bold hover:bg-[#800D22] transition-colors whitespace-nowrap shrink-0 shadow-[0_6px_16px_rgba(181,18,43,0.22)]"
+              className="relative inline-flex items-center gap-1 sm:gap-1.5 h-9 sm:h-10 px-2.5 sm:px-3.5 rounded-[8px] bg-[#B5122B] text-white text-xs font-bold hover:bg-[#800D22] transition-colors whitespace-nowrap shrink-0 shadow-[0_6px_16px_rgba(181,18,43,0.22)]"
             >
               <ShoppingBag className="w-4 h-4" />
               <span className="tabular-nums">{cartItemCount}</span>
@@ -225,9 +236,13 @@ export const Navbar: React.FC = () => {
 
             <button
               type="button"
-              onClick={() => setMobileMenuOpen((v) => !v)}
+              onClick={() => {
+                setMobileMenuOpen((v) => !v);
+                setSearchOpen(false);
+              }}
               aria-label="Toggle navigation menu"
-              className="xl:hidden w-10 h-10 rounded-[8px] flex items-center justify-center text-[#171717] hover:bg-[#F4F6F8] transition-colors"
+              aria-expanded={mobileMenuOpen}
+              className="xl:hidden w-9 h-9 sm:w-10 sm:h-10 rounded-[8px] flex items-center justify-center text-[#171717] hover:bg-[#F4F6F8] transition-colors"
             >
               {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
@@ -236,10 +251,10 @@ export const Navbar: React.FC = () => {
 
         {/* Interactive Live Search Overlay & Suggestions Dropdown */}
         {searchOpen && (
-          <div className="border-t border-[#E5E5E5] bg-[#FAF9F7] px-4 sm:px-6 lg:px-8 py-5 shadow-[0_24px_55px_rgba(23,23,23,0.12)]">
+          <div className="border-t border-[#E5E5E5] bg-[#FAF9F7] px-3 sm:px-6 lg:px-8 py-4 sm:py-5 shadow-[0_24px_55px_rgba(23,23,23,0.12)] max-h-[calc(100dvh-6rem)] overflow-y-auto">
             <div className="max-w-4xl mx-auto space-y-4">
-              <form onSubmit={handleSearchSubmit} className="flex items-center gap-2">
-                <div className="relative flex-1">
+              <form onSubmit={handleSearchSubmit} className="flex flex-wrap sm:flex-nowrap items-center gap-2">
+                <div className="relative flex-1 min-w-0 w-full sm:w-auto">
                   <Search className="w-4 h-4 text-[#777777] absolute left-3.5 top-1/2 -translate-y-1/2" />
                   <input
                     type="text"
@@ -262,7 +277,7 @@ export const Navbar: React.FC = () => {
                 </div>
                 <button
                   type="submit"
-                  className="px-5 h-11 text-xs font-bold uppercase tracking-wider text-white bg-[#B5122B] rounded-[8px] hover:bg-[#800D22] transition-colors whitespace-nowrap shrink-0"
+                  className="flex-1 sm:flex-initial px-4 sm:px-5 h-10 sm:h-11 text-xs font-bold uppercase tracking-wider text-white bg-[#B5122B] rounded-[8px] hover:bg-[#800D22] transition-colors whitespace-nowrap shrink-0"
                 >
                   Search
                 </button>
@@ -270,7 +285,7 @@ export const Navbar: React.FC = () => {
                   type="button"
                   onClick={() => setSearchOpen(false)}
                   aria-label="Close search"
-                  className="h-11 px-3 text-xs font-semibold text-[#414141] hover:text-[#171717]"
+                  className="h-10 sm:h-11 px-3 text-xs font-semibold text-[#414141] hover:text-[#171717] border border-[#E5E5E5] sm:border-0 rounded-[8px] bg-white sm:bg-transparent"
                 >
                   Close
                 </button>
@@ -344,14 +359,14 @@ export const Navbar: React.FC = () => {
 
         {/* Mobile / Tablet Navigation Drawer */}
         {mobileMenuOpen && (
-          <div className="xl:hidden border-t border-[#E5E5E5] bg-[#FFFFFF] px-4 py-4 space-y-4">
-            <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
+          <div className="xl:hidden border-t border-[#E5E5E5] bg-[#FFFFFF] px-3 sm:px-4 py-4 space-y-4 max-h-[calc(100dvh-6rem)] overflow-y-auto shadow-[0_18px_40px_rgba(23,23,23,0.12)]">
+            <div className="grid grid-cols-1 min-[360px]:grid-cols-2 sm:grid-cols-3 gap-2">
               {PRIMARY_NAV_LINKS.map((item) => (
                 <Link
                   key={item.to}
                   to={item.to}
                   onClick={() => setMobileMenuOpen(false)}
-                  className="px-3 py-2.5 text-xs font-bold uppercase tracking-wide text-[#171717] bg-[#F4F6F8] border border-[#E5E5E5] rounded-[8px] hover:border-[#B5122B] hover:text-[#B5122B]"
+                  className="min-h-[44px] flex items-center px-3 py-2.5 text-xs font-bold uppercase tracking-wide text-[#171717] bg-[#F4F6F8] border border-[#E5E5E5] rounded-[8px] hover:border-[#B5122B] hover:text-[#B5122B]"
                 >
                   {item.label}
                 </Link>
@@ -363,7 +378,7 @@ export const Navbar: React.FC = () => {
                   key={item.to}
                   to={item.to}
                   onClick={() => setMobileMenuOpen(false)}
-                  className="px-3 py-2 text-xs font-semibold text-[#414141] hover:text-[#B5122B]"
+                  className="min-h-[40px] flex items-center px-3 py-2 text-xs font-semibold text-[#414141] hover:text-[#B5122B]"
                 >
                   {item.label}
                 </Link>

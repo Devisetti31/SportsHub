@@ -82,14 +82,14 @@ export const TeamOrdersPage: React.FC = () => {
           <p className="text-xs font-bold uppercase tracking-widest text-[#E85D75] mb-2">
             Schools · Colleges · Academies · Clubs · Corporates
           </p>
-          <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight font-display uppercase mb-3">
+          <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight font-display uppercase mb-3">
             Outfit Your Entire Team
           </h1>
           <p className="text-sm sm:text-base text-[#E5E5E5]/85 max-w-2xl leading-relaxed">
             Request volume INR pricing for custom team uniforms, school sports kits, academy equipment packs, and tournament gear. Submissions create a local quotation enquiry and generate a ready-to-send WhatsApp or Email message.
           </p>
 
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-8">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-3 mt-8">
             {[
               { icon: GraduationCap, label: 'Schools & Colleges' },
               { icon: Award, label: 'Sports Academies' },
@@ -98,7 +98,7 @@ export const TeamOrdersPage: React.FC = () => {
             ].map((item) => (
               <div
                 key={item.label}
-                className="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-[#292929] border border-white/10 text-xs font-semibold text-[#E5E5E5]"
+                className="flex items-center gap-2 sm:gap-2.5 px-2.5 sm:px-3.5 py-2.5 rounded-xl bg-[#292929] border border-white/10 text-[11px] sm:text-xs font-semibold text-[#E5E5E5]"
               >
                 <item.icon className="w-4 h-4 text-[#E85D75] shrink-0" />
                 <span>{item.label}</span>
@@ -111,9 +111,9 @@ export const TeamOrdersPage: React.FC = () => {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
         <form
           onSubmit={handleSubmit}
-          className="bg-[#FFFFFF] border border-[#E5E5E5] rounded-2xl p-6 sm:p-8 space-y-6 shadow-[0_12px_36px_rgba(23,23,23,0.05)]"
+          className="bg-[#FFFFFF] border border-[#E5E5E5] rounded-2xl p-4 sm:p-8 space-y-6 shadow-[0_12px_36px_rgba(23,23,23,0.05)]"
         >
-          <div className="flex items-center justify-between pb-4 border-b border-[#E5E5E5]">
+          <div className="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-[#E5E5E5]">
             <h2 className="text-2xl font-bold text-[#171717] font-display uppercase">
               Bulk Team &amp; Academy Quotation Form
             </h2>
@@ -289,7 +289,7 @@ export const TeamOrdersPage: React.FC = () => {
           <div className="flex flex-wrap items-center gap-3 pt-2">
             <button
               type="submit"
-              className="px-6 py-3 text-xs font-bold uppercase tracking-wider text-white bg-[#B5122B] rounded-lg hover:bg-[#800D22] shadow-[0_8px_20px_rgba(181,18,43,0.22)] transition-colors"
+              className="w-full sm:w-auto px-6 py-3 text-xs font-bold uppercase tracking-wider text-white bg-[#B5122B] rounded-lg hover:bg-[#800D22] shadow-[0_8px_20px_rgba(181,18,43,0.22)] transition-colors"
             >
               Generate Bulk Quotation Request
             </button>
@@ -298,7 +298,7 @@ export const TeamOrdersPage: React.FC = () => {
               href={buildWhatsAppUrl(formattedMessage)}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-3 text-xs font-bold uppercase tracking-wider text-white bg-[#218653] rounded-lg hover:opacity-90 transition-opacity"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 text-xs font-bold uppercase tracking-wider text-white bg-[#218653] rounded-lg hover:opacity-90 transition-opacity"
             >
               <MessageSquare className="w-4 h-4" />
               Send WhatsApp Enquiry
@@ -306,7 +306,7 @@ export const TeamOrdersPage: React.FC = () => {
 
             <a
               href={buildMailtoUrl(`Bulk Quote Enquiry: ${organizationName || 'Team Order'}`, formattedMessage)}
-              className="inline-flex items-center gap-2 px-5 py-3 text-xs font-bold uppercase tracking-wider text-[#171717] bg-[#F4F6F8] border border-[#E5E5E5] rounded-lg hover:border-[#B5122B] hover:text-[#B5122B] transition-colors"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 text-xs font-bold uppercase tracking-wider text-[#171717] bg-[#F4F6F8] border border-[#E5E5E5] rounded-lg hover:border-[#B5122B] hover:text-[#B5122B] transition-colors"
             >
               <Mail className="w-4 h-4" />
               Email Enquiry

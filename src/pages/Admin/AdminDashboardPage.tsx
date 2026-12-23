@@ -179,9 +179,9 @@ export const AdminDashboardPage: React.FC = () => {
 
         {/* Main Sidebar + Content Console */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-          {/* Dark Carbon Sidebar */}
-          <aside className="lg:col-span-3 lg:sticky lg:top-28 lg:max-h-[calc(100vh-8rem)] lg:overflow-y-auto bg-[#171717] text-white rounded-2xl p-4 border border-[#292929] space-y-1.5 shadow-[0_12px_32px_rgba(23,23,23,0.12)]">
-            <div className="px-3 py-2 mb-2 border-b border-white/10">
+          {/* Dark Carbon Sidebar (horizontal pill bar on mobile, sticky sidebar on desktop) */}
+          <aside className="lg:col-span-3 lg:sticky lg:top-28 lg:max-h-[calc(100vh-8rem)] lg:overflow-y-auto bg-[#171717] text-white rounded-2xl p-3 sm:p-4 border border-[#292929] shadow-[0_12px_32px_rgba(23,23,23,0.12)] min-w-0">
+            <div className="px-2 sm:px-3 py-2 mb-2 border-b border-white/10">
               <p className="text-[11px] font-bold uppercase tracking-widest text-[#E85D75]">
                 Local Admin Console
               </p>
@@ -189,31 +189,33 @@ export const AdminDashboardPage: React.FC = () => {
                 {BRAND_CONFIG.name} Desk
               </h1>
             </div>
-            {navItems.map((item) => {
-              const active = activeTab === item.id;
-              return (
-                <button
-                  key={item.id}
-                  type="button"
-                  onClick={() => setActiveTab(item.id)}
-                  className={`w-full flex items-center gap-2.5 px-3 py-2.5 text-xs font-bold rounded-xl transition-colors text-left ${
-                    active
-                      ? 'bg-[#B5122B] text-white'
-                      : 'text-[#E5E5E5]/80 hover:bg-[#292929] hover:text-white'
-                  }`}
-                >
-                  <item.icon className="w-4 h-4 shrink-0" />
-                  <span className="truncate">{item.label}</span>
-                </button>
-              );
-            })}
+            <div className="flex lg:flex-col overflow-x-auto lg:overflow-x-visible gap-1.5 pb-1 lg:pb-0">
+              {navItems.map((item) => {
+                const active = activeTab === item.id;
+                return (
+                  <button
+                    key={item.id}
+                    type="button"
+                    onClick={() => setActiveTab(item.id)}
+                    className={`lg:w-full shrink-0 flex items-center gap-2 lg:gap-2.5 px-3 py-2.5 text-xs font-bold rounded-xl transition-colors text-left whitespace-nowrap ${
+                      active
+                        ? 'bg-[#B5122B] text-white'
+                        : 'text-[#E5E5E5]/80 hover:bg-[#292929] hover:text-white'
+                    }`}
+                  >
+                    <item.icon className="w-4 h-4 shrink-0" />
+                    <span className="truncate">{item.label}</span>
+                  </button>
+                );
+              })}
+            </div>
           </aside>
 
           {/* Right Panel */}
-          <div className="lg:col-span-9 space-y-6">
+          <div className="lg:col-span-9 space-y-6 min-w-0">
             {activeTab === 'overview' && (
               <div className="space-y-6">
-                <div className="grid grid-cols-2 xl:grid-cols-4 gap-4">
+                <div className="grid grid-cols-2 xl:grid-cols-4 gap-3 sm:gap-4">
                   {[
                     { label: 'Catalog Products', value: products.length },
                     { label: 'Sport Disciplines', value: sports.length },
@@ -222,29 +224,29 @@ export const AdminDashboardPage: React.FC = () => {
                   ].map((kpi) => (
                     <div
                       key={kpi.label}
-                      className="bg-[#FFFFFF] border border-[#E5E5E5] rounded-2xl p-5 shadow-[0_8px_24px_rgba(23,23,23,0.04)]"
+                      className="bg-[#FFFFFF] border border-[#E5E5E5] rounded-2xl p-4 sm:p-5 shadow-[0_8px_24px_rgba(23,23,23,0.04)] min-w-0"
                     >
-                      <p className="text-xs font-bold uppercase tracking-wider text-[#777777]">
+                      <p className="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-[#777777]">
                         {kpi.label}
                       </p>
-                      <p className="text-3xl font-extrabold text-[#171717] tabular-nums mt-1 font-display">
+                      <p className="text-2xl sm:text-3xl font-extrabold text-[#171717] tabular-nums mt-1 font-display break-words">
                         {kpi.value}
                       </p>
                     </div>
                   ))}
                 </div>
 
-                <div className="bg-[#FFFFFF] border border-[#E5E5E5] rounded-2xl p-6 shadow-[0_8px_24px_rgba(23,23,23,0.04)]">
+                <div className="bg-[#FFFFFF] border border-[#E5E5E5] rounded-2xl p-4 sm:p-6 shadow-[0_8px_24px_rgba(23,23,23,0.04)]">
                   <h2 className="text-xl font-bold text-[#171717] font-display uppercase mb-4">
                     Inventory By Category
                   </h2>
-                  <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
+                  <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-4">
                     {categoryBreakdown.map(([cat, count]) => (
                       <div
                         key={cat}
-                        className="p-4 bg-[#F4F6F8] border border-[#E5E5E5] rounded-xl flex items-center justify-between"
+                        className="p-3 sm:p-4 bg-[#F4F6F8] border border-[#E5E5E5] rounded-xl flex items-center justify-between gap-2 min-w-0"
                       >
-                        <span className="text-xs font-bold text-[#171717]">{cat}</span>
+                        <span className="text-xs font-bold text-[#171717] truncate">{cat}</span>
                         <span className="px-2.5 py-0.5 text-sm font-extrabold bg-[#171717] text-white rounded tabular-nums">
                           {count}
                         </span>
@@ -349,7 +351,7 @@ export const AdminDashboardPage: React.FC = () => {
                   </div>
 
                   <div className="overflow-x-auto">
-                    <table className="w-full text-left text-xs">
+                    <table className="w-full min-w-[640px] text-left text-xs">
                       <thead className="bg-[#171717] text-white uppercase">
                         <tr>
                           <th className="px-4 py-3">SKU</th>
@@ -484,7 +486,7 @@ export const AdminDashboardPage: React.FC = () => {
                       className="bg-[#FFFFFF] border border-[#E5E5E5] rounded-2xl p-5 flex flex-col md:flex-row md:items-center justify-between gap-4"
                     >
                       <div className="space-y-1">
-                        <div className="flex items-center gap-2 text-xs text-[#777777]">
+                        <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-[#777777]">
                           <span className="font-mono font-bold text-[#B5122B]">{eq.id}</span>
                           <span>·</span>
                           <span>{eq.sport}</span>
@@ -529,7 +531,7 @@ export const AdminDashboardPage: React.FC = () => {
                       className="bg-[#FFFFFF] border border-[#E5E5E5] rounded-2xl p-5 flex flex-col md:flex-row md:items-center justify-between gap-4"
                     >
                       <div className="space-y-1">
-                        <div className="flex items-center gap-2 text-xs text-[#777777]">
+                        <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-[#777777]">
                           <span className="font-mono font-bold text-[#B5122B]">{eq.id}</span>
                           <span>·</span>
                           <span>{eq.sport}</span>
@@ -575,10 +577,10 @@ export const AdminDashboardPage: React.FC = () => {
                 ) : (
                   <div className="divide-y divide-[#E5E5E5]">
                     {demoCustomers.map((cust, i) => (
-                      <div key={i} className="p-4 flex items-center justify-between gap-4 text-xs">
-                        <div>
-                          <p className="font-bold text-[#171717]">{cust.name}</p>
-                          <p className="text-[#777777] mt-0.5">{cust.contact}</p>
+                      <div key={i} className="p-4 flex flex-wrap items-center justify-between gap-3 text-xs">
+                        <div className="min-w-0">
+                          <p className="font-bold text-[#171717] break-words">{cust.name}</p>
+                          <p className="text-[#777777] mt-0.5 break-all">{cust.contact}</p>
                         </div>
                         <div className="text-right">
                           <span className="px-2.5 py-1 rounded bg-[#F4F6F8] font-semibold text-[#171717]">
@@ -627,27 +629,27 @@ export const AdminDashboardPage: React.FC = () => {
                   Storefront Demo Configuration
                 </h2>
                 <dl className="divide-y divide-[#E5E5E5] text-sm">
-                  <div className="py-3 flex justify-between">
+                  <div className="py-3 flex flex-col sm:flex-row sm:justify-between gap-1">
                     <dt className="text-[#777777]">Brand Name</dt>
                     <dd className="font-bold text-[#171717]">{BRAND_CONFIG.name}</dd>
                   </div>
-                  <div className="py-3 flex justify-between">
+                  <div className="py-3 flex flex-col sm:flex-row sm:justify-between gap-1">
                     <dt className="text-[#777777]">Currency Configuration</dt>
                     <dd className="font-bold text-[#B5122B]">
                       {BRAND_CONFIG.currencyCode} ({BRAND_CONFIG.currencySymbol}) Only
                     </dd>
                   </div>
-                  <div className="py-3 flex justify-between">
+                  <div className="py-3 flex flex-col sm:flex-row sm:justify-between gap-1">
                     <dt className="text-[#777777]">Free Shipping Threshold</dt>
                     <dd className="font-bold text-[#171717] tabular-nums">
                       {formatINR(BRAND_CONFIG.freeShippingThreshold)}
                     </dd>
                   </div>
-                  <div className="py-3 flex justify-between">
-                    <dt className="text-[#777777]">Configured WhatsApp Placeholder</dt>
+                  <div className="py-3 flex flex-col sm:flex-row sm:justify-between gap-1">
+                    <dt className="text-[#777777]">Configured WhatsApp Number</dt>
                     <dd className="font-mono text-xs text-[#171717]">{BRAND_CONFIG.whatsappDisplay}</dd>
                   </div>
-                  <div className="py-3 flex justify-between">
+                  <div className="py-3 flex flex-col sm:flex-row sm:justify-between gap-1">
                     <dt className="text-[#777777]">Demo Coupons Active</dt>
                     <dd className="font-mono text-xs text-[#171717]">
                       {BRAND_CONFIG.demoCoupons.map((c) => c.code).join(', ')}

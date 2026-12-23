@@ -239,21 +239,21 @@ export const CheckoutPage: React.FC = () => {
               <ArrowLeft className="w-3.5 h-3.5" />
               Back to Shopping Bag
             </Link>
-            <h1 className="text-4xl font-extrabold tracking-tight text-[#171717] font-display uppercase">
+            <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#171717] font-display uppercase">
               Checkout &amp; Delivery
             </h1>
           </div>
 
-          <div className="flex items-center gap-2 sm:gap-3 text-xs font-bold uppercase tracking-wider">
-            <span className="px-3 py-1.5 rounded-[6px] bg-[#FFFFFF] border border-[#E5E5E5] text-[#777777]">
+          <div className="flex flex-wrap items-center gap-1.5 sm:gap-2.5 text-[10px] sm:text-xs font-bold uppercase tracking-wider">
+            <span className="px-2 sm:px-3 py-1 sm:py-1.5 rounded-[6px] bg-[#FFFFFF] border border-[#E5E5E5] text-[#777777] whitespace-nowrap">
               1. Bag
             </span>
             <span className="text-[#777777]">/</span>
-            <span className="px-3 py-1.5 rounded-[6px] bg-[#B5122B] text-white">
+            <span className="px-2 sm:px-3 py-1 sm:py-1.5 rounded-[6px] bg-[#B5122B] text-white whitespace-nowrap">
               2. Address &amp; Payment
             </span>
             <span className="text-[#777777]">/</span>
-            <span className="px-3 py-1.5 rounded-[6px] bg-[#FFFFFF] border border-[#E5E5E5] text-[#777777]">
+            <span className="px-2 sm:px-3 py-1 sm:py-1.5 rounded-[6px] bg-[#FFFFFF] border border-[#E5E5E5] text-[#777777] whitespace-nowrap">
               3. Order Status
             </span>
           </div>
@@ -262,7 +262,7 @@ export const CheckoutPage: React.FC = () => {
         <form onSubmit={handlePlaceOrder} noValidate className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           <div className="lg:col-span-7 xl:col-span-8 space-y-6">
             {/* Step 1: Delivery Address */}
-            <section className="bg-[#FFFFFF] border border-[#E5E5E5] rounded-2xl p-6 sm:p-7 shadow-[0_8px_24px_rgba(23,23,23,0.04)]">
+            <section className="bg-[#FFFFFF] border border-[#E5E5E5] rounded-2xl p-4 sm:p-7 shadow-[0_8px_24px_rgba(23,23,23,0.04)]">
               <div className="flex items-center gap-3 pb-4 mb-5 border-b border-[#E5E5E5]">
                 <div className="w-10 h-10 rounded-xl bg-[#B5122B]/10 text-[#B5122B] flex items-center justify-center shrink-0">
                   <MapPin className="w-5 h-5" />
@@ -381,7 +381,7 @@ export const CheckoutPage: React.FC = () => {
                   )}
                 </div>
 
-                <div className="grid grid-cols-2 gap-3">
+                <div className="grid grid-cols-1 min-[420px]:grid-cols-2 gap-3">
                   <div>
                     <label className="block text-xs font-bold uppercase tracking-wider text-[#414141] mb-1.5">
                       State <span className="text-[#B5122B]">*</span>
@@ -424,7 +424,7 @@ export const CheckoutPage: React.FC = () => {
             </section>
 
             {/* Step 2: Transaction Mode */}
-            <section className="bg-[#FFFFFF] border border-[#E5E5E5] rounded-2xl p-6 sm:p-7 shadow-[0_8px_24px_rgba(23,23,23,0.04)]">
+            <section className="bg-[#FFFFFF] border border-[#E5E5E5] rounded-2xl p-4 sm:p-7 shadow-[0_8px_24px_rgba(23,23,23,0.04)]">
               <div className="flex items-center gap-3 pb-4 mb-5 border-b border-[#E5E5E5]">
                 <div className="w-10 h-10 rounded-xl bg-[#B5122B]/10 text-[#B5122B] flex items-center justify-center shrink-0">
                   <CreditCard className="w-5 h-5" />
@@ -626,7 +626,7 @@ export const CheckoutPage: React.FC = () => {
           </div>
 
           {/* Right Column: Order Summary */}
-          <aside className="lg:col-span-5 xl:col-span-4 lg:sticky lg:top-28 lg:max-h-[calc(100vh-8rem)] lg:overflow-y-auto bg-[#FFFFFF] border border-[#E5E5E5] rounded-2xl p-6 space-y-5 shadow-[0_12px_32px_rgba(23,23,23,0.06)]">
+          <aside className="lg:col-span-5 xl:col-span-4 lg:sticky lg:top-28 lg:max-h-[calc(100vh-8rem)] lg:overflow-y-auto bg-[#FFFFFF] border border-[#E5E5E5] rounded-2xl p-4 sm:p-6 space-y-5 shadow-[0_12px_32px_rgba(23,23,23,0.06)]">
             <div className="flex items-center justify-between pb-3 border-b border-[#E5E5E5]">
               <h2 className="text-2xl font-extrabold text-[#171717] font-display uppercase">
                 Order Summary
